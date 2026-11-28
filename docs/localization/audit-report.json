@@ -1,12 +1,12 @@
 {
-  "source_commit": "49dd158d1076134a641b33efb035946536778336",
+  "source_commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
   "errors": [],
-  "reviewed_english_items": 203,
-  "english_occurrences": 227,
+  "reviewed_english_items": 241,
+  "english_occurrences": 265,
   "preserved_fences": 60,
   "translated_fences": 38,
-  "preserved_paths": 15,
-  "url_occurrences": 767,
+  "preserved_paths": 17,
+  "url_occurrences": 947,
   "promoted_docs": [
     "ask-matt",
     "code-review",
@@ -53,19 +53,7 @@
       }
     },
     {
-      "path": ".changeset/github-tracker-external-pr-list.md",
-      "skill_invocations": {
-        "/setup-matt-pocock-skills": 1
-      }
-    },
-    {
-      "path": ".changeset/setup-tracker-fixes.md",
-      "skill_invocations": {
-        "/setup-matt-pocock-skills": 1
-      }
-    },
-    {
-      "path": ".changeset/to-tickets-sub-issues.md",
+      "path": "CONTRIBUTING.md",
       "skill_invocations": {
         "/setup-matt-pocock-skills": 1
       }
@@ -132,7 +120,7 @@
         "/prototype": 1,
         "/research": 1,
         "/retro": 1,
-        "/setup-matt-pocock-skills": 4,
+        "/setup-matt-pocock-skills": 8,
         "/to-spec": 4,
         "/to-tickets": 3,
         "/triage": 1,
@@ -195,7 +183,8 @@
       "path": "docs/engineering/domain-modeling.md",
       "skill_invocations": {
         "/domain-modeling": 1,
-        "/grill-with-docs": 2
+        "/grill-with-docs": 2,
+        "/setup-matt-pocock-skills": 1
       }
     },
     {

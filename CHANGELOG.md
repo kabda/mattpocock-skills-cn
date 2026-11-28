@@ -1,8 +1,54 @@
 # mattpocock-skills
 
-## 1.3.1
+## 1.3.2
 
 <a id="patch-changes"></a>
+
+### 补丁变更
+
+- [#1194](https://github.com/mattpocock/skills/pull/1194) [`b645f47`](https://github.com/mattpocock/skills/commit/b645f47de3e17ed3bf60586c9bebb8092e0f79fd) 感谢 [@mattpocock](https://github.com/mattpocock)! - `ask-matt` 现在在说明一项技能做什么或建议跳过某步骤之前，先阅读该技能的 `SKILL.md`，不再信任自己的一行摘要（[#614](https://github.com/mattpocock/skills/issues/614)）。
+
+- [#1304](https://github.com/mattpocock/skills/pull/1304) [`5beb35b`](https://github.com/mattpocock/skills/commit/5beb35b040e3de97e54fa9e386d7e42d15c295c2) 感谢 [@mattpocock](https://github.com/mattpocock)! - `chief-of-staff` 现在把记忆存放在 LLM wiki 中（一个 `index.md` 加每个主题一页，通过收录、查询和清理维护），并作为历史记录书写：每条断言都带日期，每条关于代码的断言都引用它当时成立所在的提交。
+
+- [#1208](https://github.com/mattpocock/skills/pull/1208) [`3da8c01`](https://github.com/mattpocock/skills/commit/3da8c01116264675eeefbd6e9d59c734de9095cc) 感谢 [@mattpocock](https://github.com/mattpocock)! - `code-review` 现在在仓库中搜索标准文件，并总是把 `CODING_STANDARDS.md` / `CONTRIBUTING.md` 交给 Standards 子 agent（[#1065](https://github.com/mattpocock/skills/issues/1065)），在前台运行两个子 agent 并使用它们返回的报告（[#1073](https://github.com/mattpocock/skills/issues/1073)），通过提供的跟踪器文档而非硬编码路径解析 issue 跟踪器（[#937](https://github.com/mattpocock/skills/issues/937)）。
+
+- [#1209](https://github.com/mattpocock/skills/pull/1209) [`f3fc563`](https://github.com/mattpocock/skills/commit/f3fc5632f401156837ee3872f14fe33ccf1024ea) 感谢 [@mattpocock](https://github.com/mattpocock)! - `diagnosing-bugs` 第 5 阶段现在让 agent 在相信 Red 结果之前，把强制变异与原始副本做 `diff`，让悄悄什么都没改的编辑无法冒充失败的测试（[#955](https://github.com/mattpocock/skills/issues/955)）。
+
+- [#1187](https://github.com/mattpocock/skills/pull/1187) [`e0efb6e`](https://github.com/mattpocock/skills/commit/e0efb6e7435ebb420d8a25d6816ed1ebaa2d23d2) 感谢 [@mattpocock](https://github.com/mattpocock)! - 修复 GitHub 跟踪器模板的外部 PR 列表，它此前在 `authorAssociation` 上失败（[#468](https://github.com/mattpocock/skills/issues/468)，感谢 @lofi-coding）。重新运行 `/setup-matt-pocock-skills` 以刷新 `docs/agents/issue-tracker.md`。
+
+- [#1169](https://github.com/mattpocock/skills/pull/1169) [`59db609`](https://github.com/mattpocock/skills/commit/59db609eb1e18aaf59b63284d0e52255aff0c63c) 感谢 [@mattpocock](https://github.com/mattpocock)! - `setup-matt-pocock-skills` 写入的 GitHub issue 跟踪器模板现在告诉 agent 只向用户自己的仓库提交 issue，绝不向 `mattpocock/skills` 提交，并在第一次 `gh issue create` 之前检查目标仓库。在本仓库的克隆或 fork 中工作的 agent 曾把它们的规格说明和工单提交到这里（[#541](https://github.com/mattpocock/skills/issues/541) 到 [#550](https://github.com/mattpocock/skills/issues/550)）。
+
+- [#1193](https://github.com/mattpocock/skills/pull/1193) [`95249b0`](https://github.com/mattpocock/skills/commit/95249b0b49782349740fd9b8c6ce32b4e59e497a) 感谢 [@mattpocock](https://github.com/mattpocock)! - `grilling` 现在措辞每个问题，让回答 "yes" 接受推荐答案，同意绝不意味着回答 "no"（[#706](https://github.com/mattpocock/skills/issues/706)）。
+
+- [#1184](https://github.com/mattpocock/skills/pull/1184) [`4f4e943`](https://github.com/mattpocock/skills/commit/4f4e9433bbb7c4957ef33b1ea26686fb7c2a4cf4) 感谢 [@mattpocock](https://github.com/mattpocock)! - `handoff` 现在指明操作系统临时目录的位置（`$TMPDIR`，否则 `/tmp`；Windows 上是 `%TEMP%`），让 agent 不再猜测（[#272](https://github.com/mattpocock/skills/issues/272)）。
+
+- [#1189](https://github.com/mattpocock/skills/pull/1189) [`e48341a`](https://github.com/mattpocock/skills/commit/e48341a3d412cfeba4b9a79d3fd0331fc376ba82) 感谢 [@mattpocock](https://github.com/mattpocock)! - `implement` 现在通过 Skill 工具调用 `tdd` 和 `code-review`，而不是裸 `/skill` 文字，与 [#878](https://github.com/mattpocock/skills/issues/878) 一致。
+
+- [#1196](https://github.com/mattpocock/skills/pull/1196) [`6d6a5b9`](https://github.com/mattpocock/skills/commit/6d6a5b9072f47ee7ba1d972d8ce0ee98b7ed4394) 感谢 [@mattpocock](https://github.com/mattpocock)! - `implement` 现在从 issue 跟踪器获取传入的工单引用，并在开始前说明其标题，引用含糊时先询问（[#700](https://github.com/mattpocock/skills/issues/700)）。
+
+- [#1228](https://github.com/mattpocock/skills/pull/1228) [`ed0de59`](https://github.com/mattpocock/skills/commit/ed0de59eb5de8c2730a650cc69f588ffa64c1040) 感谢 [@mattpocock](https://github.com/mattpocock)! - `setup-matt-pocock-skills` 现在会先接好 git remote，再写入 GitHub/GitLab 跟踪器，避免跟踪器无人能达（[#1201](https://github.com/mattpocock/skills/issues/1201)），并提议用 `git mv` 把旧有的 `CONTEXT.md` / `CONTEXT-MAP.md` 改为对应的 `GLOSSARY` 名称（[#1176](https://github.com/mattpocock/skills/issues/1176)）。GitHub 模板在关闭前先评论（[#873](https://github.com/mattpocock/skills/issues/873)），读取 PR 正文及其评论（[#1138](https://github.com/mattpocock/skills/issues/1138)），把**阻塞**移入约定并带上原生 `gh` 标志（[#855](https://github.com/mattpocock/skills/issues/855)），指明统计开放阻塞项的命令（[#1118](https://github.com/mattpocock/skills/issues/1118)）。GitLab 模板用 `-O json` 列出 MR，并指明前沿查询的命令（[#1143](https://github.com/mattpocock/skills/issues/1143)）。重新运行 `/setup-matt-pocock-skills` 以刷新 `docs/agents/`。
+
+- [#1197](https://github.com/mattpocock/skills/pull/1197) [`5b7cade`](https://github.com/mattpocock/skills/commit/5b7cade4d68947f34dae71326a0ce89f09e22c9c) 感谢 [@mattpocock](https://github.com/mattpocock)! - `setup-matt-pocock-skills` 现在在 GitHub/GitLab 上创建缺少的分流标签（[#616](https://github.com/mattpocock/skills/issues/616)），修复 GitLab 模板的 `glab` 命令（[#635](https://github.com/mattpocock/skills/issues/635)），用 `--json` 读取 GitHub issue 让标签和正文完整传入（[#733](https://github.com/mattpocock/skills/issues/733)），并指明 `triage-labels.md` 中的“Label in our tracker”列（[#801](https://github.com/mattpocock/skills/issues/801)）。重新运行 `/setup-matt-pocock-skills` 以刷新 `docs/agents/`。
+
+- [#1341](https://github.com/mattpocock/skills/pull/1341) [`7739eae`](https://github.com/mattpocock/skills/commit/7739eaed7f8f3915437a8def198a6d0d7206dbc7) 感谢 [@mattpocock](https://github.com/mattpocock)! - 派发子 agent 的技能（`implement-spec`、`code-review`、`codebase-design`、`improve-codebase-architecture`、`wayfinder`、`research`、`grilling`、`chief-of-staff`）现在要求以全新的上下文窗口启动每个子 agent，而不是 fork 当前对话；有些 harness（Codex）默认 fork，这会丢掉子 agent 赖以存在的干净上下文。
+
+- [#1192](https://github.com/mattpocock/skills/pull/1192) [`3f59913`](https://github.com/mattpocock/skills/commit/3f599139104dfceabc7754eeb91319802f85e042) 感谢 [@mattpocock](https://github.com/mattpocock)! - `tdd` 现在为每个建议的 seam 附上一行说明，解释能发现什么、会遗漏什么，让 seam 的选择不再靠猜测（[#607](https://github.com/mattpocock/skills/issues/607)）。
+
+- [#1183](https://github.com/mattpocock/skills/pull/1183) [`ad5400b`](https://github.com/mattpocock/skills/commit/ad5400b930b297b0c0cb231ff1ffe42a7da666aa) 感谢 [@mattpocock](https://github.com/mattpocock)! - `teach` 的测验现在变化正确答案所在的位置（[#611](https://github.com/mattpocock/skills/issues/611)）。
+
+- [#1183](https://github.com/mattpocock/skills/pull/1183) [`ad5400b`](https://github.com/mattpocock/skills/commit/ad5400b930b297b0c0cb231ff1ffe42a7da666aa) 感谢 [@mattpocock](https://github.com/mattpocock)! - `teach` 将教学工作空间写入调用时的目录，而非技能目录（[#377](https://github.com/mattpocock/skills/issues/377)）。
+
+- [#1188](https://github.com/mattpocock/skills/pull/1188) [`cffab50`](https://github.com/mattpocock/skills/commit/cffab50350e3d96688f63f890f4d7ca0e6007cfe) 感谢 [@mattpocock](https://github.com/mattpocock)! - `to-tickets` 现在把每张工单设为其来源 issue 的子 issue（GitHub 跟踪器模板已给出命令），阻塞项是原生边时省略 `## Blocked by`。重新运行 `/setup-matt-pocock-skills` 以刷新 `docs/agents/issue-tracker.md`。感谢 @richardwhatever（[#554](https://github.com/mattpocock/skills/issues/554)）和 @adamslowe（[#262](https://github.com/mattpocock/skills/issues/262)）。
+
+- [#1181](https://github.com/mattpocock/skills/pull/1181) [`8295b8e`](https://github.com/mattpocock/skills/commit/8295b8e10d4cdb6cce772a56dda7b7c37075074d) 感谢 [@mattpocock](https://github.com/mattpocock)! - `wayfinder` 不再给地图或工单打 `ready-for-agent` 标签（[#518](https://github.com/mattpocock/skills/issues/518)），只用真实 issue id 写交叉引用（[#507](https://github.com/mattpocock/skills/issues/507)），不从研究分支创建 PR（[#576](https://github.com/mattpocock/skills/issues/576)），并按工单标签指名的类型解决每张工单（[#625](https://github.com/mattpocock/skills/issues/625)）。感谢 @jcwayne、@baob、@rynz 和 @sponge-b0b。
+
+- [#1237](https://github.com/mattpocock/skills/pull/1237) [`49dd158`](https://github.com/mattpocock/skills/commit/49dd158d1076134a641b33efb035946536778336) 感谢 [@mattpocock](https://github.com/mattpocock)! - `wizard` 模板修复：`_existing` 解码双引号包裹的 `.env` 值，回车保留当前值不再存入引号（[#1220](https://github.com/mattpocock/skills/issues/1220)）；各阶段在 `run_wizard` 内运行，运行中途编辑脚本不会杀掉它（[#1142](https://github.com/mattpocock/skills/issues/1142)）；`tput clear` 失败时 `_clear` 回退到 ANSI（[#1081](https://github.com/mattpocock/skills/issues/1081)）；`write_env` 同时设置 shell 变量（[#1041](https://github.com/mattpocock/skills/issues/1041)）；移除未使用的 `RED`（[#1003](https://github.com/mattpocock/skills/issues/1003)）。
+
+- [#1198](https://github.com/mattpocock/skills/pull/1198) [`868c4cf`](https://github.com/mattpocock/skills/commit/868c4cf20cb7e08bc805c388ff1f305dbedd261a) 感谢 [@mattpocock](https://github.com/mattpocock)! - `wizard` 模板修复：`ask` 使用 Readline，方向键可以移动光标（[#741](https://github.com/mattpocock/skills/issues/741)）；`write_env` 用单引号包裹值，让空格、`#`、`$` 和引号在 `source` 与 dotenv 中存活（[#770](https://github.com/mattpocock/skills/issues/770)）；没有浏览器打开器时 `open_url` 打印自行打开的警告（[#774](https://github.com/mattpocock/skills/issues/774)）；`write_env` 穿透符号链接的 `.env` 写入并保留既有文件的模式（[#811](https://github.com/mattpocock/skills/issues/811)）；`ask` 和 `ask_secret` 在 EOF 时失败而不是循环（[#852](https://github.com/mattpocock/skills/issues/852)）。
+
+## 1.3.1
+
+<a id="patch-changes-1"></a>
 
 ### 补丁变更
 
@@ -36,7 +82,7 @@
 
   如果已有此次变更前生成的 `CONTEXT.md`（或 `CONTEXT-MAP.md`），用 `git mv` 改成新名称；技能之后只查找 `GLOSSARY.md`/`GLOSSARY-MAP.md`。
 
-<a id="patch-changes-1"></a>
+<a id="patch-changes-2"></a>
 
 ### 补丁变更
 
@@ -68,7 +114,7 @@
 
 ## 1.2.3
 
-<a id="patch-changes-2"></a>
+<a id="patch-changes-3"></a>
 
 ### 补丁变更
 
@@ -84,7 +130,7 @@
 
 ## 1.2.2
 
-<a id="patch-changes-3"></a>
+<a id="patch-changes-4"></a>
 
 ### 补丁变更
 
@@ -165,7 +211,7 @@
 
 - [#533](https://github.com/mattpocock/skills/pull/533) [`45afd80`](https://github.com/mattpocock/skills/commit/45afd8074a8b7de5fe073845d080fa9dd6c429fa) 感谢 [@mattpocock](https://github.com/mattpocock)! - 为 **`improve-codebase-architecture`** 的探索步骤添加 YAGNI 范围过滤。不再均匀扫描整个仓库，而是聚焦变更实际发生处：你指定方向就采用，否则读取最近约 20 条提交消息，把探索偏向活跃开发路径。没人触及代码中的深化机会，是永远兑现不了的重构；只有持续编辑的地方才能获得杠杆效应，所以报告不再整理仓库中休眠的角落。
 
-<a id="patch-changes-4"></a>
+<a id="patch-changes-5"></a>
 
 ### 补丁变更
 
@@ -278,7 +324,7 @@
   - **HITL / AFK 工单分类。** 每种工单类型要么 **HITL**（人在环：追问、原型），要么 **AFK**（agent 独立：研究；task 两者均可）。HITL 工单只能通过实时交流解决，因此“等人回答”自然由标签导出；追问 agent 自问自答，按定义就违反 HITL。（这修复了学员报告 `/wayfinder` 追问*自己*而非人的问题。）
   - **恢复无迷雾时提前退出。** 开场广度优先追问没有发现迷雾，说明一个会话足以完成旅程；此时停止并询问你希望如何继续，不创建没人需要的地图。
 
-<a id="patch-changes-5"></a>
+<a id="patch-changes-6"></a>
 
 ### 补丁变更
 
@@ -296,7 +342,7 @@
 
 ## 1.0.1
 
-<a id="patch-changes-6"></a>
+<a id="patch-changes-7"></a>
 
 ### 补丁变更
 
@@ -349,7 +395,7 @@
 
 - [`47bde84`](https://github.com/mattpocock/skills/commit/47bde84da032afb2e5058f997f3bbca47d321dbd) 感谢 [@mattpocock](https://github.com/mattpocock)! - 在所有文档中，把技能分类从 **Commands / Skills** 改为**用户调用 / 模型调用**，并添加 `docs/invocation.md` 定义区别：用户调用技能只有你输入时才可访问，负责编排；模型调用技能也能在任务适合时自动使用。用户调用技能可以调用模型调用技能，但绝不能调用另一项用户调用技能。
 
-<a id="patch-changes-7"></a>
+<a id="patch-changes-8"></a>
 
 ### 补丁变更
 

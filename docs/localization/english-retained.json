@@ -1,5 +1,5 @@
 {
-  "source_commit": "49dd158d1076134a641b33efb035946536778336",
+  "source_commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
   "candidates": [
     {
       "id": "009456c14b078eef58144adfeb7c83c3e09bc056fb213e8f2b2ed0a196d27cd3",
@@ -142,7 +142,7 @@
       "part": "code_inline",
       "text": "gh issue comment",
       "context": "gh issue comment <number> --body \"...\"",
-      "occurrences": 1,
+      "occurrences": 2,
       "reason": "原样命令示例及其参数，包含自然语言参数时也不改写命令；本任务不执行。"
     },
     {
@@ -180,6 +180,15 @@
       "context": "- [书籍：Zatsiorsky 与 Kraemer 著 _The Science and Practice of Strength Training_](https://example.com)",
       "occurrences": 1,
       "reason": "著作标题，与作者和来源身份一起保留；其余说明中文。"
+    },
+    {
+      "id": "2193a3e1c59e699bb499ec3c47ce2793424268eca1f8b6214c5ac6ed6163a308",
+      "path": "CHANGELOG.md",
+      "part": "code_inline",
+      "text": "gh issue create",
+      "context": "gh issue create",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
     },
     {
       "id": "22dc890d8f0280904bc604e0eb62277e74cf8a13bd6e4e34559c36b73de73c06",
@@ -234,6 +243,15 @@
       "context": "         dashed seam lines, hand-drawn-feeling arrow heads, etc. */",
       "occurrences": 1,
       "reason": "HTML 模板中 CSS 区域的代码解释注释，随原 CSS/脚本代码原样保留；可见页面文字已翻译。"
+    },
+    {
+      "id": "2acbfb3d5c6023c002b2f48564566aa9ee2f2d8206ec2b9f0aedf272c363b79a",
+      "path": "skills/in-progress/software-factory/GIT-HOSTS.md",
+      "part": "text",
+      "text": "Bitbucket Data Center",
+      "context": "最快过时的：beta 和预览状态（整个 agent 原生和 Git 存储类型）、速率限制数字、哪个套餐解锁关卡，以及收购、关停和重开后的可用性。例如截至 2026-10，AWS CodeCommit 已重新对新客户开放，Bitbucket Data Center 只作为与 Cloud 的混合许可证出售。",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
     },
     {
       "id": "2c49dbcd4d77731ae6089702f01561707e0559bc4c85b48813b1f71b349450c1",
@@ -317,6 +335,15 @@
       "reason": "固定模板标题、状态字段或输出字面量；其他文件/技能引用该名称，保留原文以维持协议。"
     },
     {
+      "id": "38b699094055edbf9fa062460b565658d82c2226db015d0f161b9d9aa0ea8cf6",
+      "path": "skills/in-progress/software-factory/RUNNERS.md",
+      "part": "text",
+      "text": "Claude Managed Agents",
+      "context": "Claude Managed Agents",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
       "id": "39d88cb0eee0a170361a76c4c6568b7434390f29b25246dbbf72659110372803",
       "path": ".agents/install-block.md",
       "part": "code_inline",
@@ -324,6 +351,24 @@
       "context": "npm run version",
       "occurrences": 1,
       "reason": "npm 版本发布脚本调用名，保留命令。"
+    },
+    {
+      "id": "3f1de693f824960bebaa8e4177132369422a7bde100cb4da2b8faaf41455b01a",
+      "path": "skills/in-progress/software-factory/RUNNERS.md",
+      "part": "text",
+      "text": "Copilot coding agent",
+      "context": "Copilot coding agent",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
+      "id": "407a851f5600181aae8e6e4538a5b509347b7aee5a4f3c81bb118a69fff703c7",
+      "path": "skills/in-progress/software-factory/TICKET-TRACKERS.md",
+      "part": "text",
+      "text": "Duo Agent Platform",
+      "context": "：由工作项触发的 Duo Agent Platform 流程。",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
     },
     {
       "id": "41be9ad5c68cfe7c014777a81327f9f618609d13a24552de15b30e239b1ab9b3",
@@ -360,6 +405,15 @@
       "context": "pi install git:…",
       "occurrences": 1,
       "reason": "Pi 的 Git 来源安装命令占位示例，保留 CLI 语法。"
+    },
+    {
+      "id": "42fdc2f7e45af14192558386d88e990d5f5d18843915ef108f6ef2191482b02a",
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md",
+      "part": "code_inline",
+      "text": "glab issue create",
+      "context": "glab issue create --linked-issues <map> --link-type relates_to",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
     },
     {
       "id": "44ac615c17a62ec658eb5b0e1aa624aeef6f0a634bbde657af137a7e8d27dc7c",
@@ -470,6 +524,15 @@
       "reason": "完整英文调用示例的一部分；固定提示词与 GLOSSARY.md 路径保留。"
     },
     {
+      "id": "4df109497e68c7381ed7f768c1d182a59e7cda3e081640d326bb19989d7ef768",
+      "path": "skills/in-progress/software-factory/RUNNERS.md",
+      "part": "text",
+      "text": "GitLab hosted runners",
+      "context": "GitLab hosted runners",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
       "id": "4e6de5cd8427427dfe4593ecefb32b568981a2ade4d7e51fd7fdcec31d2ec977",
       "path": "skills/in-progress/writing-beats/SKILL.md",
       "part": "text",
@@ -524,6 +587,15 @@
       "reason": "来源机构名称，保留英文身份或词形。"
     },
     {
+      "id": "54cfafc7d73f9be07696b846286b1063d6e979d9c117535afdf81a7eef8d1774",
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+      "part": "code_inline",
+      "text": "gh issue create",
+      "context": "gh issue create",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
+    },
+    {
       "id": "54deb4121f9b5f48e81cb588a6ac84dcbbff834efabd0ea29373b89b81a1a957",
       "path": "skills/engineering/triage/AGENT-BRIEF.md",
       "part": "fence:1",
@@ -551,6 +623,15 @@
       "reason": "测试名称字面量，须与 tests.md 内测试代码一致；自然含义已有中文解释。"
     },
     {
+      "id": "55de54295ab66cf4acf28d8f0004ebce97a0f62e33e8a71f3c23a1deae705e6f",
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+      "part": "code_inline",
+      "text": "gh issue create",
+      "context": "gh issue create --blocked-by <n>,<n> ...",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
+    },
+    {
       "id": "576b70f5bff6f123d4f710becff4939107d931437733d911c5cb762bab895269",
       "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
       "part": "code_inline",
@@ -569,6 +650,15 @@
       "reason": "固定模板标题、状态字段或输出字面量；其他文件/技能引用该名称，保留原文以维持协议。"
     },
     {
+      "id": "5861cb92692996bb7123cb37592e70ab463bdd7f63eede381cd5cf66c9e35bc3",
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+      "part": "code_inline",
+      "text": "gh issue view",
+      "context": "gh issue view <n> --json blockedBy",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
+    },
+    {
       "id": "5a3cea5eb72dd8cc7f6d6b6e52eea91592016f3610e2fb3416a0c07d9c2e20d4",
       "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md",
       "part": "code_inline",
@@ -576,6 +666,15 @@
       "context": "glab issue close",
       "occurrences": 1,
       "reason": "原样命令示例及其参数，包含自然语言参数时也不改写命令；本任务不执行。"
+    },
+    {
+      "id": "5aac30fa56308a4d051626afcf19d50147a798c6f2a28cffa820e24e75945190",
+      "path": "skills/in-progress/software-factory/RUNNERS.md",
+      "part": "text",
+      "text": "Claude Code self-hosted environments",
+      "context": "，以及哪些套餐解锁功能。截至 2026-10，Claude Managed Agents 和 Claude Code self-hosted environments 都在 beta。",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
     },
     {
       "id": "5b027880f8b03575180a8c175d73311ada21e510fc4224c79f7e1885cad943d6",
@@ -614,6 +713,15 @@
       "reason": "固定模板标题、状态字段或输出字面量；其他文件/技能引用该名称，保留原文以维持协议。"
     },
     {
+      "id": "5deeee531d9c7db314fc42d8a8749adc16366102bad21893f330f3a0945d6172",
+      "path": "skills/in-progress/software-factory/OBSERVABILITY-PLATFORMS.md",
+      "part": "text",
+      "text": "Claude Managed Agents",
+      "context": "：模型平台替你发送追踪，例如 Claude Managed Agents 发送到 Claude Console 中设置的 OTLP 目标。（",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
       "id": "5e0563bc9950a3b129808934186a583e3e2bd8e59e5e5775391283163dd3aa03",
       "path": "skills/engineering/triage/AGENT-BRIEF.md",
       "part": "code_inline",
@@ -621,6 +729,15 @@
       "context": "gh issue list --label needs-triage",
       "occurrences": 1,
       "reason": "原样命令示例及其参数，包含自然语言参数时也不改写命令；本任务不执行。"
+    },
+    {
+      "id": "5e1b08bcf55e7a57e2a572d0791c36f846df094866784919c2e8b751d3350b3f",
+      "path": "skills/in-progress/software-factory/RUNNERS.md",
+      "part": "text",
+      "text": "Copilot coding agent on ARC",
+      "context": "Copilot coding agent on ARC",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
     },
     {
       "id": "5f7ecf228c807830f64a848ab781f052a1ad26c4bc4d64a25cb1c1d8a1dfee98",
@@ -713,6 +830,15 @@
       "reason": "固定模板标题、状态字段或输出字面量；其他文件/技能引用该名称，保留原文以维持协议。"
     },
     {
+      "id": "64cb1f44809c0ae47eef419811c8632c2cbe86b4fae1414056ea53db3d8d9228",
+      "path": "skills/in-progress/software-factory/RUNNERS.md",
+      "part": "text",
+      "text": "Claude Code cloud",
+      "context": "Claude Code cloud",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
       "id": "6806e9b02e99c87d15911fb8e6edbb2a39b9c18a87a88d444599a64fd9468ced",
       "path": "CHANGELOG.md",
       "part": "text",
@@ -720,6 +846,15 @@
       "context": " 措辞，使其适合通用场景。description 和正文不再把访谈限定为软件计划：“this plan” → “this”、“enact the plan” → “act on it”、“exploring the codebase” → “exploring the environment”。方法未变，现在读起来是对任意计划、决策或想法的压力测试。",
       "occurrences": 1,
       "reason": "CHANGELOG 逐字说明旧新触发措辞的差异，保留被比较的原字符串。"
+    },
+    {
+      "id": "689f02e3abb831667f99118e4f9b38883e0d383b8489faab3e02a1d14d5155a8",
+      "path": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "part": "code_inline",
+      "text": "git remote add origin",
+      "context": "git remote add origin <url>",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
     },
     {
       "id": "68b6bb7f6bb363a8f781dc90813b8f94bf7b2062f204fc8951b4ba1dd0ebda9e",
@@ -785,6 +920,15 @@
       "reason": "固定模板标题、状态字段或输出字面量；其他文件/技能引用该名称，保留原文以维持协议。"
     },
     {
+      "id": "72937b393fb5f4202d71228841a1cf070cc9dc3769c200ca366e2cc3109c2e8a",
+      "path": "skills/in-progress/software-factory/RUNNERS.md",
+      "part": "text",
+      "text": "Claude Code self-hosted environments",
+      "context": "Claude Code self-hosted environments",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
       "id": "73f5c853038a3804455fd36b3caedcf27831629d3977075f2cea421f40a0130c",
       "path": "skills/engineering/code-review/SKILL.md",
       "part": "frontmatter.description",
@@ -810,6 +954,15 @@
       "context": "<!-- 参见“Out of scope”：判定超出目标的工作；已关闭，永不转化为工单 -->",
       "occurrences": 1,
       "reason": "固定模板标题、状态字段或输出字面量；其他文件/技能引用该名称，保留原文以维持协议。"
+    },
+    {
+      "id": "7539c51a490e9a2c467c8f9d4e9256412b7d9603f45da1e360ead4695c180c86",
+      "path": "skills/in-progress/software-factory/RUNNERS.md",
+      "part": "text",
+      "text": "Claude Managed Agents",
+      "context": "，以及哪些套餐解锁功能。截至 2026-10，Claude Managed Agents 和 Claude Code self-hosted environments 都在 beta。",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
     },
     {
       "id": "7603ae0c035b5db29e71f8e781cd6781054cdabadd2a76526f0719cbbc776641",
@@ -884,6 +1037,15 @@
       "reason": "固定模板标题、状态字段或输出字面量；其他文件/技能引用该名称，保留原文以维持协议。"
     },
     {
+      "id": "805e999d96279675b3e1e9e6c3ad10f91104796556999e7954e4f62ce13fc526",
+      "path": "skills/in-progress/software-factory/OBSERVABILITY-PLATFORMS.md",
+      "part": "text",
+      "text": "Claude Agent SDK",
+      "context": "：agent harness 自行导出 OpenTelemetry。Claude Code 和 Claude Agent SDK 使用 ",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
       "id": "81959aac73010b85957ba8133ef0ff30e8ad1ccb6a0d336f9b3ca496af9666c6",
       "path": ".agents/writing-docs.md",
       "part": "code_inline",
@@ -956,6 +1118,15 @@
       "reason": "HTML 模板中 CSS 区域的代码解释注释，随原 CSS/脚本代码原样保留；可见页面文字已翻译。"
     },
     {
+      "id": "8d16479cf7de77e8f7e4c207d39f48a086fbe8ec920ca3d783c8676695122abb",
+      "path": "CHANGELOG.md",
+      "part": "text",
+      "text": "Label in our tracker",
+      "context": " 中的“Label in our tracker”列（",
+      "occurrences": 1,
+      "reason": "triage-labels.md 的固定列名，保留原文。"
+    },
+    {
       "id": "8d7552eb32718f56520e081dc72ea7193fe0af6c8e18d5c9d780bcf5adfcf725",
       "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md",
       "part": "code_inline",
@@ -974,13 +1145,13 @@
       "reason": "固定模板标题、状态字段或输出字面量；其他文件/技能引用该名称，保留原文以维持协议。"
     },
     {
-      "id": "8f683a9df66e49bc6129950e3448c5100aeb90c6f05495c4fee60a2dde2ed00d",
-      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+      "id": "9099926b9c4b02bb810d59987f72b561270424a1bc4f04c0ff612cf040e19476",
+      "path": ".changeset/software-factory-frontmatter.md",
       "part": "code_inline",
-      "text": "gh issue close",
-      "context": "gh issue close <number> --comment \"...\"",
+      "text": "npx skills add",
+      "context": "npx skills add",
       "occurrences": 1,
-      "reason": "原样命令示例及其参数，包含自然语言参数时也不改写命令；本任务不执行。"
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
     },
     {
       "id": "909ad04076e92ab21bd0c03d264dd5c03b066c28683d96908ea867bcf1369970",
@@ -1010,6 +1181,15 @@
       "reason": "GitHub 标签创建命令，保留 gh label create 子命令。"
     },
     {
+      "id": "91c7fd7cb14106b178c8885fc627bb37c8c66bf1b1dba28e7aa3874b63e99519",
+      "path": "skills/in-progress/software-factory/RUNNERS.md",
+      "part": "text",
+      "text": "Actions Runner Controller",
+      "context": "Actions Runner Controller",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
       "id": "92d6d3d975d1ea6060583eea0e069ae505a066c51aa6596f3ed9c628e969b446",
       "path": "docs/productivity/wait-what.md",
       "part": "text",
@@ -1017,6 +1197,15 @@
       "context": " 中已有的引导词。ASD-STE100 Simplified Technical English 决定表达风格，通用语言提供名词。技能、",
       "occurrences": 1,
       "reason": "ASD-STE100 标准专名，保留英文身份或词形。"
+    },
+    {
+      "id": "934fe5c2401b4ba9daaf83e2025e1944c94a7fd491b288d48c455fa0bf65d08b",
+      "path": "skills/in-progress/software-factory/OBSERVABILITY-PLATFORMS.md",
+      "part": "text",
+      "text": "Claude Agent SDK",
+      "context": "Claude Agent SDK",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
     },
     {
       "id": "9512c849b1c0b607bec820e98a5a8c594007963b547f594390703f15cba481f0",
@@ -1044,6 +1233,15 @@
       "context": " 引用；这些都是向导必须产出的值。之后展示有序阶段列表供你确认，再将各阶段映射为人类遵循的精确路径（\"Dashboard → Developers → API keys → Reveal test key → copy\"）。不知道当前 UI 时，会问你或查文档，不会编造点击步骤。",
       "occurrences": 1,
       "reason": "示例 UI 点击路径中的按钮标签，保持可定位的原始文字。"
+    },
+    {
+      "id": "9c429b15969eef907b7ae423a4bbd29ff4e0acba7d00b5dd9bf3e4dfc101e84f",
+      "path": "skills/in-progress/software-factory/GIT-HOSTS.md",
+      "part": "text",
+      "text": "GitLab next-gen SCM",
+      "context": "GitLab next-gen SCM",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
     },
     {
       "id": "9da44db20c90232ddfb644fee3b328ff3198e1a235e171ab717154138c0914f0",
@@ -1172,6 +1370,15 @@
       "reason": "固定模板标题、状态字段或输出字面量；其他文件/技能引用该名称，保留原文以维持协议。"
     },
     {
+      "id": "adab3852a4dd235be37057f60cde5a4688d3fa0feb70a84c605c0ce7511484de",
+      "path": "skills/in-progress/software-factory/GIT-HOSTS.md",
+      "part": "text",
+      "text": "GitHub Enterprise Server",
+      "context": "：代码必须留在本地或隔离网内，用户想要零席位成本，或 SaaS API 预算限制了繁忙的工厂。Forgejo 和 Gitea 适合小团队，捆绑 issue 加兼容 GitHub Actions 的 CI；GitLab 自管理和 GitHub Enterprise Server 适合组织，保留其 Apps 和服务账号。",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
       "id": "aeec3c7ef9f352ecd86b9fcd02a257c3872f66829113d4c6d2ee91d7dda944be",
       "path": "CHANGELOG.md",
       "part": "text",
@@ -1188,15 +1395,6 @@
       "context": "What it does",
       "occurrences": 1,
       "reason": "固定模板标题、状态字段或输出字面量；其他文件/技能引用该名称，保留原文以维持协议。"
-    },
-    {
-      "id": "af7bd06f2662a3c1c71c05a78d7c3d8c54af2d38e4b12764d64044b904911d87",
-      "path": "skills/in-progress/chief-of-staff/SKILL.md",
-      "part": "text",
-      "text": "Directly Responsible Individual",
-      "context": "你是此目标的直接责任人（Directly Responsible Individual）。你获授权进行比平时更长远的思考，必须同时考虑两条线：",
-      "occurrences": 1,
-      "reason": "已译“直接责任人”；保留 Directly Responsible Individual 原术语作为对照。"
     },
     {
       "id": "afc019e30f32b5f5f1d9163e2a3bc049936679b3dc4ec17978cbb0eacf82cd69",
@@ -1262,6 +1460,15 @@
       "reason": "原样命令示例及其参数，包含自然语言参数时也不改写命令；本任务不执行。"
     },
     {
+      "id": "b463219559829a8e03e9432116f667448aa9166bf26e4b18d615496a6a9bff32",
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+      "part": "code_inline",
+      "text": "gh issue edit",
+      "context": "gh issue edit <child> --add-blocked-by <blocker>",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
+    },
+    {
       "id": "b4e99c2c1cd1504b4db05468099012ef35426ff188132dfb7695d792442a4330",
       "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md",
       "part": "code_inline",
@@ -1269,6 +1476,24 @@
       "context": "glab issue note <number> --message \"...\"",
       "occurrences": 2,
       "reason": "原样命令示例及其参数，包含自然语言参数时也不改写命令；本任务不执行。"
+    },
+    {
+      "id": "b6a639fc8b43b512450a3397f3aee517056bdd870353e60e2f3e1832d80711c6",
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+      "part": "code_inline",
+      "text": "gh issue close",
+      "context": "gh issue close --comment",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
+    },
+    {
+      "id": "b6e332d4504d348179550aeff7509227a28ea61618ad439d29741cfcb721b655",
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+      "part": "code_inline",
+      "text": "gh pr view",
+      "context": "gh pr view <number>",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
     },
     {
       "id": "b77806f1ac63f8b8360caaf88d37bb10b159de5d26ff06ce51d3dc869f6b082a",
@@ -1296,6 +1521,15 @@
       "context": "，并按其中说明执行。因此，这套技能不绑定 GitHub，也无需编辑任何技能文件来改用其他位置。用 \"link the skills to a custom issue tracker\"（将技能连接到自定义 issue 跟踪器）调用，任何可通过程序连接的系统都能使用，技能无需改动。",
       "occurrences": 1,
       "reason": "原文明确的触发或用户操作短语；保留英文触发条件，周围解释已译为中文。"
+    },
+    {
+      "id": "b8953f9815e83ce94232a82a74d10159669233fbd6811dac0554d69f6f3bec3b",
+      "path": "skills/in-progress/software-factory/OBSERVABILITY-PLATFORMS.md",
+      "part": "text",
+      "text": "OpenAI Agents SDK traces",
+      "context": "OpenAI Agents SDK traces",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
     },
     {
       "id": "b8bd41aa0eb981c6fd1445d8a707d3bcd38b73a2cbc85e810754930b79b087c4",
@@ -1361,6 +1595,15 @@
       "reason": "模板中的 <closed ticket title> 占位标识，保留尖括号、字段文本和链接结构。"
     },
     {
+      "id": "bd21f369122cafdc8ac651d6c41d442f2bfa6d650a4d729ad01aa1fbd04d5cb1",
+      "path": "skills/in-progress/software-factory/RUNNERS.md",
+      "part": "text",
+      "text": "Cursor self-hosted pool",
+      "context": "Cursor self-hosted pool",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
       "id": "bff2ecb97b064756f45a6de3063e68c0ff18dc48cfc73cc83412775f3dcc4166",
       "path": "skills/in-progress/writing-beats/SKILL.md",
       "part": "text",
@@ -1368,6 +1611,15 @@
       "context": "用户说 \"rewrite that beat\"（重写该节拍）或 \"go back and try a different beat 3\"（回去换一种第三节拍）时，就照做：原位编辑，其他部分不动。",
       "occurrences": 1,
       "reason": "原文明确的触发或用户操作短语；保留英文触发条件，周围解释已译为中文。"
+    },
+    {
+      "id": "c16b9f77b94fb539754dbb73173010dc34a43e9646c0318633bab3440e59f760",
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+      "part": "code_inline",
+      "text": "gh issue close",
+      "context": "gh issue close <number>",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
     },
     {
       "id": "c23daa8cff8cec97b8734da5a033ca1e19d3bcf342be8e455f8f2a215fc86154",
@@ -1406,6 +1658,15 @@
       "reason": "原样命令示例及其参数，包含自然语言参数时也不改写命令；本任务不执行。"
     },
     {
+      "id": "c55e609fb0995d4622ed0f6eaaf4248bc868ff2579116f0f5b9e0c4e349165e1",
+      "path": "skills/in-progress/software-factory/OBSERVABILITY-PLATFORMS.md",
+      "part": "text",
+      "text": "GitHub Actions run logs",
+      "context": "GitHub Actions run logs",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
       "id": "c5643f82cb79bb6b82977762ab83c38ba9560a58fe9daf83e4f286482711cbf0",
       "path": "docs/engineering/diagnosing-bugs.md",
       "part": "code_inline",
@@ -1424,13 +1685,13 @@
       "reason": "固定模板标题、状态字段或输出字面量；其他文件/技能引用该名称，保留原文以维持协议。"
     },
     {
-      "id": "c7d5ca84016d4ef05a5c8b2e5e3d527ddbf7d60a54c5537ab384eb507f756cdb",
-      "path": "skills/in-progress/chief-of-staff/SKILL.md",
-      "part": "text",
-      "text": "pit of success",
-      "context": "任何工作的第一步，都应考虑如何改善 agent 工作的环境。Agent 在**成功之坑（pit of success）**中表现出色：",
+      "id": "c76e7ece7ba4f512dd1897e3f7b10472fa511221b4ae2fde237a48818a864bdf",
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md",
+      "part": "code_inline",
+      "text": "glab mr list",
+      "context": "glab mr list -O json",
       "occurrences": 1,
-      "reason": "已译“成功之坑”；保留 pit of success 作为软件设计术语对照。"
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
     },
     {
       "id": "c8f508ad077064780ccedc8824ceda8cf4d676745dc9bf53da5f49a7da69b974",
@@ -1505,6 +1766,24 @@
       "reason": "固定模板标题、状态字段或输出字面量；其他文件/技能引用该名称，保留原文以维持协议。"
     },
     {
+      "id": "d3cf4765daa03bf27334efb43e66d47d00c1423ccb2f74ebaf11ee05a32c2356",
+      "path": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "part": "code_inline",
+      "text": "gh repo view",
+      "context": "gh repo view",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
+    },
+    {
+      "id": "d3d9c87a8d8345bb8b8bd243b857907b51ab5fc568401c3de4681ebf5d1f2ff4",
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+      "part": "code_inline",
+      "text": "gh repo view",
+      "context": "gh repo view --json nameWithOwner",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
+    },
+    {
       "id": "d73b67c2c9e451ac37c8d72ea998618e88ed7e7af181f5f6be9180ff6e6354bd",
       "path": "skills/engineering/code-review/SKILL.md",
       "part": "text",
@@ -1577,6 +1856,15 @@
       "reason": "skills.sh 更新命令，保持 npx skills update 可执行接口。"
     },
     {
+      "id": "df29b87ea4c6832b0a8dd387577b93d187cf0613a7461669f03081ea54495793",
+      "path": "skills/in-progress/software-factory/OBSERVABILITY-PLATFORMS.md",
+      "part": "text",
+      "text": "Datadog Agent Observability",
+      "context": "Datadog Agent Observability",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
       "id": "e03de30687b987ebc4606dde19c7a181060694ae92c4623b7feeff4caeea30f7",
       "path": ".agents/adr/0002-ship-as-a-claude-code-plugin.md",
       "part": "code_inline",
@@ -1586,6 +1874,24 @@
       "reason": "原样命令示例及其参数，包含自然语言参数时也不改写命令；本任务不执行。"
     },
     {
+      "id": "e1bb1be15a76ab90def8beb9118dbb33f8be43817dcfce53ca5bb8b01f051bd6",
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md",
+      "part": "code_inline",
+      "text": "glab api projects",
+      "context": "glab api projects/:id/issues/<map>/links",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
+    },
+    {
+      "id": "e1faa28540b4dfae7f1087bf94eb5ddbf242c6c326b42b8346f5b6fcdc7401ba",
+      "path": "skills/in-progress/software-factory/OBSERVABILITY-PLATFORMS.md",
+      "part": "text",
+      "text": "Daytona sandbox telemetry",
+      "context": "Daytona sandbox telemetry",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
       "id": "e206a5d8837505f42a65e96a0e30457306aa76e2027967b50957664801b4b2f3",
       "path": "skills/in-progress/writing-fragments/SKILL.md",
       "part": "text",
@@ -1593,6 +1899,15 @@
       "context": "fog of war",
       "occurrences": 1,
       "reason": "原文用于引导概念的固定术语，保留英文身份或词形。"
+    },
+    {
+      "id": "e28ce7737e17f73a21101b973428db16679b100f65ed36be46e25c13e9c602a7",
+      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
+      "part": "code_inline",
+      "text": "gh api repos",
+      "context": "gh api repos/<owner>/<repo>/issues/<n> --jq .issue_dependencies_summary.blocked_by",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
     },
     {
       "id": "e339afb43298a4bad42bb119ce8ff8cc00863a92d2e0046a53f89d6173ae228d",
@@ -1609,8 +1924,17 @@
       "part": "code_inline",
       "text": "glab issue list",
       "context": "glab issue list -O json",
-      "occurrences": 2,
+      "occurrences": 1,
       "reason": "GitLab JSON 查询命令，特别保留修正后的 -O json 参数。"
+    },
+    {
+      "id": "e432f40b7c83571e26c82612222fddeb71eaf8f122aab8f16b19f4b8bf74bbfd",
+      "path": "skills/in-progress/software-factory/OBSERVABILITY-PLATFORMS.md",
+      "part": "text",
+      "text": "B sandbox logs and metrics",
+      "context": "E2B sandbox logs and metrics",
+      "occurrences": 1,
+      "reason": "E2B 产品名与文档标题；扫描自 E2B 的词尾 B 起匹配，保留英文身份。"
     },
     {
       "id": "e59daa42addba397c65683f882edf13c9f9e40842b55ba1cb8e4cf812f11ed32",
@@ -1658,6 +1982,15 @@
       "reason": "GitHub REST API 请求命令，保留 POST、仓库路径及 sub_issue_id 数据库 id 参数。"
     },
     {
+      "id": "e86816e8ee95d1720f6d9e874b9af1428ac3a094a3be0c968fcf1e15afd49431",
+      "path": "skills/in-progress/software-factory/GIT-HOSTS.md",
+      "part": "text",
+      "text": "GitHub Enterprise Server",
+      "context": "GitHub Enterprise Server",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
       "id": "eaeb1e9705f091ae3e97838e05b46a8652895bc98274d6646081a8ed1c2eedb9",
       "path": "skills/engineering/diagnosing-bugs/SKILL.md",
       "part": "code_inline",
@@ -1685,6 +2018,15 @@
       "reason": "原样命令示例及其参数，包含自然语言参数时也不改写命令；本任务不执行。"
     },
     {
+      "id": "ec798a6e9f458cfe696522a024cfc5d5eeb44a20d88241b81a998b2d90e85d71",
+      "path": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
+      "part": "code_inline",
+      "text": "glab repo view",
+      "context": "glab repo view",
+      "occurrences": 1,
+      "reason": "CLI 命令字面量（gh/glab/git/npx），按原样保留。"
+    },
+    {
       "id": "ee42453afc2a12314530d782683946bcd242aa1fbdd31ec139d887c687e78416",
       "path": "skills/engineering/wayfinder/SKILL.md",
       "part": "text",
@@ -1710,15 +2052,6 @@
       "context": "gh label create",
       "occurrences": 1,
       "reason": "原样命令示例及其参数，包含自然语言参数时也不改写命令；本任务不执行。"
-    },
-    {
-      "id": "f4c4af5685b07685545874f40ea8c3e76d51eab2e38685262a362e939b9bbc3d",
-      "path": ".changeset/setup-tracker-fixes.md",
-      "part": "text",
-      "text": "Label in our tracker",
-      "context": " 的 “Label in our tracker” 列（#801）。重新运行 ",
-      "occurrences": 1,
-      "reason": "更新日志引用上游模板表头 Label in our tracker 的原名称；当前中文模板引用已同步成中文。"
     },
     {
       "id": "f6c285447937b371ede1945a3110e7c1f600c9b04bcede50f61c2855fd1a18d0",
@@ -1766,6 +2099,15 @@
       "reason": "原样命令示例及其参数，包含自然语言参数时也不改写命令；本任务不执行。"
     },
     {
+      "id": "fa25c96f6e52804fc24eeb73fc1bba154ed94b6980d4090e2677c004eaffb32c",
+      "path": "skills/in-progress/software-factory/RUNNERS.md",
+      "part": "text",
+      "text": "Claude Code GitHub Action",
+      "context": "Claude Code GitHub Action",
+      "occurrences": 1,
+      "reason": "产品或文档名称，保留英文身份。"
+    },
+    {
       "id": "fa9a622e2f392cfdd3c8f8eef6df7293d480f4a6e23c0dc97a93a0749ef53d61",
       "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md",
       "part": "code_inline",
@@ -1782,6 +2124,15 @@
       "context": "gh issue create --parent <n>",
       "occurrences": 1,
       "reason": "原样命令示例及其参数，包含自然语言参数时也不改写命令；本任务不执行。"
+    },
+    {
+      "id": "fbcacb19baef5ac0c281407f353d97ec3fa0f7a377be21bdcd90e99bd079b3b5",
+      "path": "skills/in-progress/software-factory/OBSERVABILITY-PLATFORMS.md",
+      "part": "text",
+      "text": "OTel GenAI agent spans",
+      "context": "OTel GenAI agent spans",
+      "occurrences": 1,
+      "reason": "OpenTelemetry 文档页标题，保留英文身份。"
     },
     {
       "id": "fbefd07658327c93ee4321b6e8db6a83cb6aabd28e48224e926cc035a8d935d0",
@@ -1809,15 +2160,6 @@
       "context": "是其底线，来自 Fowler《Refactoring》第 3 章的十二种代码坏味道：Mysterious Name（含混的名称）、Duplicated Code（重复代码）、Feature Envy（依恋情结）、Data Clumps（数据泥团）、Primitive Obsession（基本类型偏执）、Repeated Switches（重复的条件分支）、Shotgun Surgery（霰弹式修改）、Divergent Change（发散式变化）、Speculative Generality（夸夸其谈的通用性）、Message Chains（消息链）、Middle Man（中间人）、Refused Bequest（拒绝继承的遗产）。每种都是带标签的启发式判断（\"possible Feature Envy\"），绝不是硬性违规；每种都按",
       "occurrences": 1,
       "reason": "代码审查启发式的示例标签，保留英文身份或词形。"
-    },
-    {
-      "id": "febd71e225360dc58d0470ab7bb88386ef4c1739701d6ebcdece0d50cc15d929",
-      "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md",
-      "part": "code_inline",
-      "text": "glab mr list",
-      "context": "glab mr list -F json",
-      "occurrences": 1,
-      "reason": "原样命令示例及其参数，包含自然语言参数时也不改写命令；本任务不执行。"
     },
     {
       "id": "ff9508cb3f6cd79af347bf3a4abb9e507109f0a01962fd58892b842aac7c762d",
@@ -2277,6 +2619,12 @@
       "reason": "GitHub Actions 运行工作流；标签、API 调用、评论字符串、脚本与条件按上游原字节保留。"
     },
     {
+      "path": ".github/workflows/check.yml",
+      "mode": "100644",
+      "sha256": "34d6b0fdd267aa03f427e449275aa7bc31ffbe97086ab02c172a5a64b702f6d9",
+      "reason": "GitHub Actions 运行工作流；标签、API 调用、运行字符串、脚本与条件按上游原字节保留。"
+    },
+    {
       "path": ".gitignore",
       "mode": "100644",
       "sha256": "a7e7370254fc919ab78ddf61e0e3763b80ea7ade18863c6650c329da44b8ec7b",
@@ -2297,8 +2645,8 @@
     {
       "path": "package-lock.json",
       "mode": "100644",
-      "sha256": "b89967d44b654ceb7b9fcc7e0d6c3f74fb110bb96eb66c65bac14099c729338d",
-      "reason": "依赖锁定文件，包名、版本、完整性值和依赖结构逐字节保留。"
+      "sha256": "c75a88398f8a65ca08a3b2e02700f40798d21df5fce8c3fe9dcba261a6b0d2ba",
+      "reason": "依赖锁文件；键、值、版本与完整性哈希逐字节保留。"
     },
     {
       "path": "scripts/link-skills.sh",
@@ -2317,6 +2665,12 @@
       "mode": "100644",
       "sha256": "1ef892ec79e2f41ffe4c4d051f0e29d70401219499b6a11e717e5db337d78984",
       "reason": "独立程序/脚本及配置代码，含注释和字符串均逐字节保留；文件 mode 不变。"
+    },
+    {
+      "path": "scripts/check-frontmatter.mjs",
+      "mode": "100644",
+      "sha256": "927bbb09063374f8a1ceca96c62543ce911ebc9fb407c03e1ac95ae75d60d0db",
+      "reason": "可执行检查脚本；代码与注释按原字节保留。"
     },
     {
       "path": "skills/engineering/diagnosing-bugs/scripts/hitl-loop.template.sh",
@@ -2343,5 +2697,5 @@
       "reason": "独立程序/脚本及配置代码，含注释和字符串均逐字节保留；文件 mode 不变。"
     }
   ],
-  "review_method": "2026-10-11：上下文与内容未变的记录继承既有逐项复核；新增英文候选逐项判断为命令、固定输出、界面名称、英文调用示例或已附中文的术语。新增原样围栏逐块检查，程序工作流及脚本原字节核对。非代码正文和说明模板不因处于围栏中而免译。"
+  "review_method": "2026-11-28：上下文与内容未变的记录继承既有逐项复核；新增英文候选逐项判断为 CLI 命令、固定列名或产品/文档名称。新增原样路径按上游原字节核对。非代码正文和说明模板不因处于围栏中而免译。"
 }

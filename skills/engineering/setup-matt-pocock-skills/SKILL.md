@@ -28,7 +28,7 @@ disable-model-invocation: true
 
 - `git remote -v` 和 `.git/config`：这是 GitHub 仓库吗？是哪一个？
 - 仓库根目录的 `AGENTS.md` 和 `CLAUDE.md`：是否存在？其中是否已有 `## Agent skills` 章节？
-- 仓库根目录的 `GLOSSARY.md` 和 `GLOSSARY-MAP.md`
+- 仓库根目录的 `GLOSSARY.md` 和 `GLOSSARY-MAP.md`，以及旧有的 `CONTEXT.md` / `CONTEXT-MAP.md`。存在旧文件时，提议用 `git mv` 改为对应的 `GLOSSARY` 名称，并改写 `docs/agents/domain.md` 中的这些名称。
 - `docs/adr/` 及任何 `src/*/docs/adr/` 目录
 - `docs/agents/`：是否已经存在本技能以前的输出？
 - `.scratch/`：它可能表明已经采用本地 Markdown issue 跟踪约定
@@ -55,6 +55,8 @@ disable-model-invocation: true
 - **其他**（Jira、Linear 等）：请用户用一段话描述流程；技能将其记录为自由格式文字
 
 将选择记录在 `docs/agents/issue-tracker.md`。GitHub 和 GitLab 模板带有“将 PR 作为请求来源”的开关，默认**关闭**。保持关闭，不要主动提出：希望把外部 PR 放入分流队列的用户，可以之后自行修改文件中的开关。
+
+GitHub 或 GitLab 跟踪器需要一个可达的仓库。用户选择其中之一，而没有 `git remote` 指向该主机时，先向用户取得仓库 URL 并接好（必要时 `git init`，再 `git remote add origin <url>`），然后才继续。完成标准：在本目录内运行 `gh repo view` / `glab repo view` 能打印出该项目；做不到时，停下来告诉用户缺了什么。
 
 **B 部分：分流标签词汇。** 如果没有安装 `triage`（探索时已查明），完全跳过，因为未安装的技能不需要标签。
 

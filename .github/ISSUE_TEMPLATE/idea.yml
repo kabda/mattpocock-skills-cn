@@ -1,5 +1,6 @@
 name: 想法或反馈
-description: 基于实际遇到的失败，改进现有技能。
+description: 基于实际遇到的失败，改进现有技能。一个 issue 只提一项修改。
+labels: [enhancement, needs-triage]
 body:
   - type: markdown
     attributes:
@@ -16,6 +17,10 @@ body:
       label: 提交前
       options:
         - label: 我已阅读 `SCOPE.md` 并检查 `.out-of-scope/`，本建议不属于其中任何一项。
+          required: true
+        - label: 本 issue 只涉及一个问题。
+          required: true
+        - label: 我已搜索开放和已关闭的 issue，确认没有重复。
           required: true
   - type: input
     id: skill
@@ -35,6 +40,6 @@ body:
     id: change
     attributes:
       label: 建议的修改
-      description: 尽量具体地说明你会怎样修改技能。
+      description: 能解决问题的最小修改。描述它，不要粘贴重写后的 SKILL.md。
     validations:
       required: true

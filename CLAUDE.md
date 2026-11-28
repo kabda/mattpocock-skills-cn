@@ -24,6 +24,8 @@
 
 本仓库所有文字中都不用 em dash（`SKILL.md`、docs、`README.md`、`CHANGELOG.md`、ADR、changeset、代码注释）。句子需要它时，按实际表达需要改用逗号、冒号、句号、括号或连词重写；绝不盲目替换字符。
 
+每个派发子 agent 的技能都要求以全新的上下文窗口启动它。有些 harness（例如 Codex）默认 fork 父对话，而 fork 会继承父级上下文，这正是子 agent 本想摆脱的东西。
+
 ## Agent skills
 
 ### Triage labels

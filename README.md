@@ -1,4 +1,4 @@
-本仓库是 Matt Pocock 的 mattpocock/skills 项目的非官方简体中文翻译，基于冻结提交 49dd158d1076134a641b33efb035946536778336。下文第一人称及安装来源均保留上游身份，安装命令指向英文上游。详见[中文版本说明](wiki/translation.html)。
+本仓库是 Matt Pocock 的 mattpocock/skills 项目的非官方简体中文翻译，基于冻结提交 bbadaa631c37af594e5a05c9cefacd9956136b18。下文第一人称及安装来源均保留上游身份，安装命令指向英文上游。详见[中文版本说明](wiki/translation.html)。
 
 <p>
   <a href="https://www.aihero.dev/s/skills-newsletter">

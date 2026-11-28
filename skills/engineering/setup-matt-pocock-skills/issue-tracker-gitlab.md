@@ -27,7 +27,7 @@
 设为 `yes` 时，MR 使用与 issue 相同的标签和状态，通过对应的 `glab mr` 命令处理：
 
 - **读取 MR**：`glab mr view <number> --comments`，以及用于获取 diff 的 `glab mr diff <number>`。
-- **列出待分流的外部 MR**：`glab mr list -F json`，然后只保留作者不是项目成员／所有者的 MR（贡献者的 MR，而不是维护者进行中的工作）。
+- **列出待分流的外部 MR**：`glab mr list -O json`，然后只保留作者不是项目成员／所有者的 MR（贡献者的 MR，而不是维护者进行中的工作）。
 - **评论／加标签／关闭**：`glab mr note`、`glab mr update --label`/`--unlabel`、`glab mr close`。
 
 与 GitHub 不同，GitLab 对 issue 和 MR 分别编号，因此只要知道维护者指的是哪种来源，`#42` 就没有歧义。
@@ -49,8 +49,8 @@
 由 `/wayfinder` 使用。**地图**是一个 issue，以**子 issue** 作为工单。
 
 - **地图**：一个带 `wayfinder:map` 标签的 issue，正文包含 Notes / Decisions-so-far / Fog。`glab issue create --label wayfinder:map`。（在支持原生 epic 的 GitLab 套餐中，也可以由 epic 承载地图；带标签的 issue 则适用于所有环境。）
-- **子工单**：issue 描述顶部包含 `Part of #<map>`，并带标签 `wayfinder:<type>`（`research`/`prototype`/`grilling`/`task`）。领取后，工单分配给主导工作的开发者。
+- **子工单**：issue 描述顶部包含 `Part of #<map>`，关联到地图（`glab issue create --linked-issues <map> --link-type relates_to`），并带标签 `wayfinder:<type>`（`research`/`prototype`/`grilling`/`task`）。领取后，工单分配给主导工作的开发者。
 - **阻塞**：GitLab 的**原生阻塞链接**，是规范且在 UI 中可见的表示。使用 `/blocked_by #<n>` 快捷操作，以 note 发布（`glab issue note <child> --message "/blocked_by #<blocker>"`）。原生阻塞链接属于 Premium/Ultimate 功能；免费套餐（或不可用时）回退为描述顶部的一行 `Blocked by: #<n>, #<n>`。所有阻塞项关闭后，工单解除阻塞。
-- **查询前沿**：用 `glab issue list -O json` 限定地图子项，去掉有未关闭阻塞项或已有 assignee 的工单：指向开放 issue 的原生 `blocked_by` 链接（`glab api projects/:id/issues/<child-iid>/links`），或 `Blocked by` 行中的开放 issue；地图顺序中第一个优先。
+- **查询前沿**：用 `glab api projects/:id/issues/<map>/links` 列出地图子项，保留带 `wayfinder:<type>` 标签的开放 issue；去掉有未关闭阻塞项或已有 assignee 的工单：指向开放 issue 的原生 `blocked_by` 链接（`glab api projects/:id/issues/<child-iid>/links`），或 `Blocked by` 行中的开放 issue；地图顺序中第一个优先。
 - **领取**：`glab issue update <n> --assignee @me`，这是会话的第一次写入。
 - **解决**：先 `glab issue note <n> --message "<answer>"`，再 `glab issue close <n>`，然后将上下文指针（要点 + 链接）追加到地图的 Decisions-so-far。

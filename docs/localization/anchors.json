@@ -3539,15 +3539,15 @@
       "method": "在中文标题前添加原 fragment 的显式锚点"
     },
     {
-      "source_heading": "Minor Changes",
-      "translated_heading": "次要变更",
-      "fragment": "minor-changes",
-      "method": "在中文标题前添加原 fragment 的显式锚点"
-    },
-    {
       "source_heading": "Patch Changes",
       "translated_heading": "补丁变更",
       "fragment": "patch-changes-1",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Minor Changes",
+      "translated_heading": "次要变更",
+      "fragment": "minor-changes",
       "method": "在中文标题前添加原 fragment 的显式锚点"
     },
     {
@@ -3563,6 +3563,12 @@
       "method": "在中文标题前添加原 fragment 的显式锚点"
     },
     {
+      "source_heading": "Patch Changes",
+      "translated_heading": "补丁变更",
+      "fragment": "patch-changes-4",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
       "source_heading": "Minor Changes",
       "translated_heading": "次要变更",
       "fragment": "minor-changes-1",
@@ -3571,7 +3577,7 @@
     {
       "source_heading": "Patch Changes",
       "translated_heading": "补丁变更",
-      "fragment": "patch-changes-4",
+      "fragment": "patch-changes-5",
       "method": "在中文标题前添加原 fragment 的显式锚点"
     },
     {
@@ -3583,13 +3589,13 @@
     {
       "source_heading": "Patch Changes",
       "translated_heading": "补丁变更",
-      "fragment": "patch-changes-5",
+      "fragment": "patch-changes-6",
       "method": "在中文标题前添加原 fragment 的显式锚点"
     },
     {
       "source_heading": "Patch Changes",
       "translated_heading": "补丁变更",
-      "fragment": "patch-changes-6",
+      "fragment": "patch-changes-7",
       "method": "在中文标题前添加原 fragment 的显式锚点"
     },
     {
@@ -3607,7 +3613,7 @@
     {
       "source_heading": "Patch Changes",
       "translated_heading": "补丁变更",
-      "fragment": "patch-changes-7",
+      "fragment": "patch-changes-8",
       "method": "在中文标题前添加原 fragment 的显式锚点"
     }
   ],
@@ -3893,21 +3899,395 @@
   ],
   "skills/in-progress/chief-of-staff/SKILL.md": [
     {
-      "source_heading": "Schedules",
-      "translated_heading": "定期计划",
-      "fragment": "schedules",
+      "source_heading": "Delegate",
+      "translated_heading": "委派",
+      "fragment": "delegate",
       "method": "在中文标题前添加原 fragment 的显式锚点"
     },
     {
-      "source_heading": "Subagents",
-      "translated_heading": "子 agent",
-      "fragment": "subagents",
+      "source_heading": "Procedures",
+      "translated_heading": "流程",
+      "fragment": "procedures",
       "method": "在中文标题前添加原 fragment 的显式锚点"
     },
     {
-      "source_heading": "Strategic View",
-      "translated_heading": "战略视角",
-      "fragment": "strategic-view",
+      "source_heading": "Remember",
+      "translated_heading": "记录",
+      "fragment": "remember",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Write history, not the present",
+      "translated_heading": "写历史，不写现状",
+      "fragment": "write-history-not-the-present",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "After friction",
+      "translated_heading": "阻力之后",
+      "fragment": "after-friction",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    }
+  ],
+  "CONTRIBUTING.md": [
+    {
+      "source_heading": "Contributing",
+      "translated_heading": "贡献指南",
+      "fragment": "contributing",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Where each request goes",
+      "translated_heading": "每种请求去哪里",
+      "fragment": "where-each-request-goes",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Issues written with AI",
+      "translated_heading": "用 AI 写的 issue",
+      "fragment": "issues-written-with-ai",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    }
+  ],
+  "skills/in-progress/software-factory/SKILL.md": [
+    {
+      "source_heading": "Tasks and runs",
+      "translated_heading": "任务与运行",
+      "fragment": "tasks-and-runs",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Services",
+      "translated_heading": "服务",
+      "fragment": "services",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Designing a factory",
+      "translated_heading": "设计工厂",
+      "fragment": "designing-a-factory",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Start slow",
+      "translated_heading": "慢起步",
+      "fragment": "start-slow",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Fill every slot",
+      "translated_heading": "填满每个槽位",
+      "fragment": "fill-every-slot",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Question every task",
+      "translated_heading": "追问每项任务",
+      "fragment": "question-every-task",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    }
+  ],
+  "skills/in-progress/software-factory/EXAMPLE-TASKS.md": [
+    {
+      "source_heading": "Example tasks",
+      "translated_heading": "示例任务",
+      "fragment": "example-tasks",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Untriaged tickets pile up",
+      "translated_heading": "未分流的工单堆积",
+      "fragment": "untriaged-tickets-pile-up",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Ready tickets wait for someone to build them",
+      "translated_heading": "就绪工单等人来实现",
+      "fragment": "ready-tickets-wait-for-someone-to-build-them",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "PRs wait for review",
+      "translated_heading": "PR 等待审查",
+      "fragment": "prs-wait-for-review",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Failed automated reviews sit unfixed",
+      "translated_heading": "失败的自动审查无人修复",
+      "fragment": "failed-automated-reviews-sit-unfixed",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Specs are too big for one run",
+      "translated_heading": "规格说明大到一次运行做不完",
+      "fragment": "specs-are-too-big-for-one-run",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Migrating to a stricter automated check",
+      "translated_heading": "迁移到更严格的自动检查",
+      "fragment": "migrating-to-a-stricter-automated-check",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Users report bugs nobody reads",
+      "translated_heading": "用户报告的 bug 无人阅读",
+      "fragment": "users-report-bugs-nobody-reads",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Production problems are found late",
+      "translated_heading": "生产问题发现得太晚",
+      "fragment": "production-problems-are-found-late",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "The factory's own runs fail",
+      "translated_heading": "工厂自己的运行失败",
+      "fragment": "the-factorys-own-runs-fail",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "The codebase drifts",
+      "translated_heading": "代码库漂移",
+      "fragment": "the-codebase-drifts",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "The same mistakes keep coming back",
+      "translated_heading": "同样的错误反复出现",
+      "fragment": "the-same-mistakes-keep-coming-back",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    }
+  ],
+  "skills/in-progress/software-factory/TICKET-TRACKERS.md": [
+    {
+      "source_heading": "Ticket trackers",
+      "translated_heading": "工单跟踪器",
+      "fragment": "ticket-trackers",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "The types",
+      "translated_heading": "类型",
+      "fragment": "the-types",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "1. Git-host tracker",
+      "translated_heading": "1. Git 托管平台自带跟踪器",
+      "fragment": "1-git-host-tracker",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "2. Agent-native dev tracker",
+      "translated_heading": "2. Agent 原生开发跟踪器",
+      "fragment": "2-agent-native-dev-tracker",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "3. Open-source dev tracker",
+      "translated_heading": "3. 开源开发跟踪器",
+      "fragment": "3-open-source-dev-tracker",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "4. General work tool",
+      "translated_heading": "4. 通用工作工具",
+      "fragment": "4-general-work-tool",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "5. Repo-native tracker",
+      "translated_heading": "5. 仓库原生跟踪器",
+      "fragment": "5-repo-native-tracker",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "6. Build-your-own",
+      "translated_heading": "6. 自建",
+      "fragment": "6-build-your-own",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Researching further",
+      "translated_heading": "进一步调研",
+      "fragment": "researching-further",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Durable gotchas",
+      "translated_heading": "持久的陷阱",
+      "fragment": "durable-gotchas",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    }
+  ],
+  "skills/in-progress/software-factory/GIT-HOSTS.md": [
+    {
+      "source_heading": "Git hosts",
+      "translated_heading": "Git 托管平台",
+      "fragment": "git-hosts",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "The types",
+      "translated_heading": "类型",
+      "fragment": "the-types",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "All-in-one platforms",
+      "translated_heading": "一体化平台",
+      "fragment": "all-in-one-platforms",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Suite git hosts",
+      "translated_heading": "套件 Git 托管平台",
+      "fragment": "suite-git-hosts",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Self-hosted git hosts",
+      "translated_heading": "自托管 Git 托管平台",
+      "fragment": "self-hosted-git-hosts",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Review-first and decentralised git hosts",
+      "translated_heading": "审查优先与去中心化 Git 托管平台",
+      "fragment": "review-first-and-decentralised-git-hosts",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Agent-native git hosts",
+      "translated_heading": "Agent 原生 Git 托管平台",
+      "fragment": "agent-native-git-hosts",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Git storage for runs",
+      "translated_heading": "供运行使用的 Git 存储",
+      "fragment": "git-storage-for-runs",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Researching further",
+      "translated_heading": "进一步调研",
+      "fragment": "researching-further",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Durable gotchas",
+      "translated_heading": "持久的陷阱",
+      "fragment": "durable-gotchas",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    }
+  ],
+  "skills/in-progress/software-factory/RUNNERS.md": [
+    {
+      "source_heading": "Runners",
+      "translated_heading": "运行器",
+      "fragment": "runners",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "CI runners",
+      "translated_heading": "CI 运行器",
+      "fragment": "ci-runners",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "MicroVM APIs",
+      "translated_heading": "MicroVM API",
+      "fragment": "microvm-apis",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Bundled agent platforms",
+      "translated_heading": "捆绑 agent 平台",
+      "fragment": "bundled-agent-platforms",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Bring-your-own worker",
+      "translated_heading": "自带 worker",
+      "fragment": "bring-your-own-worker",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Own VPS or containers",
+      "translated_heading": "自有 VPS 或容器",
+      "fragment": "own-vps-or-containers",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Researching further",
+      "translated_heading": "进一步调研",
+      "fragment": "researching-further",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "The questions that decide the slot",
+      "translated_heading": "决定槽位的问题",
+      "fragment": "the-questions-that-decide-the-slot",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Where the answers live",
+      "translated_heading": "答案在哪里",
+      "fragment": "where-the-answers-live",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "What goes stale fastest",
+      "translated_heading": "什么最快过时",
+      "fragment": "what-goes-stale-fastest",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    }
+  ],
+  "skills/in-progress/software-factory/OBSERVABILITY-PLATFORMS.md": [
+    {
+      "source_heading": "Observability platforms",
+      "translated_heading": "可观测性平台",
+      "fragment": "observability-platforms",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "How runners hook in",
+      "translated_heading": "运行器如何接入",
+      "fragment": "how-runners-hook-in",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Type 1: None (the runner or orchestrator product shows enough)",
+      "translated_heading": "类型 1：无（运行器或编排器产品已展示足够）",
+      "fragment": "type-1-none-the-runner-or-orchestrator-product-shows-enough",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Type 2: LLM and agent tracing platform",
+      "translated_heading": "类型 2：LLM 与 agent 追踪平台",
+      "fragment": "type-2-llm-and-agent-tracing-platform",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Type 3: General APM and logging backend",
+      "translated_heading": "类型 3：通用 APM 与日志后端",
+      "fragment": "type-3-general-apm-and-logging-backend",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Type 4: LLM gateway with request logging",
+      "translated_heading": "类型 4：带请求日志的 LLM 网关",
+      "fragment": "type-4-llm-gateway-with-request-logging",
+      "method": "在中文标题前添加原 fragment 的显式锚点"
+    },
+    {
+      "source_heading": "Researching further",
+      "translated_heading": "进一步调研",
+      "fragment": "researching-further",
       "method": "在中文标题前添加原 fragment 的显式锚点"
     }
   ]

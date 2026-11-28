@@ -1,11 +1,11 @@
 {
   "mode": "全量",
-  "source_commit": "49dd158d1076134a641b33efb035946536778336",
-  "paths": 190,
-  "skills": 38,
-  "reviewed_paths": 175,
-  "reviewed_skills": 38,
-  "preserved_paths": 15,
+  "source_commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+  "paths": 191,
+  "skills": 39,
+  "reviewed_paths": 174,
+  "reviewed_skills": 39,
+  "preserved_paths": 17,
   "errors": [],
   "notes": [
     {

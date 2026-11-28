@@ -16,4 +16,5 @@ npx skills@latest add mattpocock/skills --skill=<name>
 - **[writing-shape](./writing-shape/SKILL.md)**：读取原始素材 Markdown 文件，逐段塑成文章，每一步都讨论格式选择。
 - **[claude-handoff](./claude-handoff/SKILL.md)**：通过 `claude --bg` 把交接摘要作为提示词，将当前对话交给立即接手工作的全新后台 agent。由用户调用。
 - **[setup-ts-deep-modules](./setup-ts-deep-modules/SKILL.md)**：把 dependency-cruiser 接入 TypeScript 仓库，让每个包成为深模块：实现隐藏在子目录，只能经入口文件访问，测试也通过入口验证行为。由用户调用。
-- **[chief-of-staff](./chief-of-staff/SKILL.md)**：在长时间运行的单个会话中，协调子 agent 和定期计划推进长期目标，并持续改善 agent 工作环境。由用户调用。
+- **[software-factory](./software-factory/SKILL.md)**：设计软件工厂的共享语言：工厂运行的任务，以及接入的各项服务。与 grilling 会话配合调用。由用户调用。
+- **[chief-of-staff](./chief-of-staff/SKILL.md)**：把工作委派给全新的子 agent，并把它学到的东西记入带日期的 wiki，让下一个会话能接着推进。由用户调用。

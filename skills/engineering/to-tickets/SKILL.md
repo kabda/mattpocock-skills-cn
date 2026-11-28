@@ -99,7 +99,7 @@ disable-model-invocation: true
 
 ## Parent
 
-指向跟踪器中父 issue 的引用（如果来源是已有 issue，否则省略本节）。
+父 issue 的标题，后跟其在跟踪器上的引用。
 
 ## What to build
 

@@ -66,8 +66,8 @@ ADR 的三个条件只要缺少一个，就不创建 ADR。容易撤销的决策
 **我的 `GLOSSARY.md` 已经有 500 行、1,000 行甚至 3,000 行，该怎么办？**
 大小是症状，不是病因：这个文件吸收了本不属于术语表的实现细节和决策。修复方法是直接下达指令：`/grill-with-docs make my GLOSSARY.md more concise and remove any implementation details from it`。对膨胀的文件运行后，大部分内容都会被移除。只有文件已经足够精简，却仍覆盖两个读者不愿同时记住的领域时，才考虑用 `GLOSSARY-MAP.md` 拆分；拆分一个膨胀文件，只会得到几个膨胀文件。本技能目前的指导还不足以从源头防止这种增长，跟踪该问题的 issue 仍未解决。
 
-**为什么叫 `GLOSSARY.md`，而不是 `GLOSSARY.md`？**
-这是整套技能中争论最多的命名问题，尚无定论。反对当前名称的理由很充分：既然它“只是术语表，仅此而已”，`GLOSSARY.md` 就能直接说明这一点；正如一位读者所说，“对于 AI agent，一切都是[上下文](https://www.aihero.dev/ai-coding-dictionary/context)”。支持当前名称的理由在于映射：`GLOSSARY-MAP.md` 指向多个 `GLOSSARY.md` 文件读起来很自然，`GLOSSARY-MAP.md` 则没有这种效果，而且 `context` 是 DDD 中表示模型限界区域的常用词。至少有一个人维护本地 fork，仅仅为了重命名这个文件。你也可以这样做，但技能集中的其他每个技能都在寻找 `GLOSSARY.md`，所以重命名意味着全部都要修改。
+**为什么叫 `GLOSSARY.md`，而不是 `CONTEXT.md`？**
+1.3.0 之前它叫 `CONTEXT.md`（以及 `CONTEXT-MAP.md`）。这个文件只是术语表，仅此而已，所以 `GLOSSARY.md` 能直接说明这一点；正如一位读者所说，“对于 AI agent，一切都是[上下文](https://www.aihero.dev/ai-coding-dictionary/context)”。如果你的仓库还有 `CONTEXT.md`，重新运行 `/setup-matt-pocock-skills`：它会提议用 `git mv` 改名，并更新 `docs/agents/domain.md`。技能集中的每个技能都在寻找 `GLOSSARY.md`，所以保留旧名意味着全部都要修改。
 
 **`/ubiquitous-language` 去哪了？**
 它被移除了，并不是被标记为弃用。它的职责转移到 `domain-modeling`，后者会持续维护整个模型，而不是从一场对话中倒出一份术语表。词汇约束变得更加关键，而非更加次要：如今它在追问、分流和绘图过程中作为底层能力运行，不再是需要你记得单独执行的一轮工作。

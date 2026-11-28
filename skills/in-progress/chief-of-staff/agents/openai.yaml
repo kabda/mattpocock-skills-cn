@@ -1,5 +1,5 @@
 interface:
   display_name: "Chief Of Staff"
-  short_description: "在单个会话中协调子 agent，持续推进长期目标"
+  short_description: "把工作委派给全新的子 agent，并把它学到的东西记入带日期的 wiki"
 policy:
   allow_implicit_invocation: false

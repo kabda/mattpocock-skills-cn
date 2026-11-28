@@ -164,9 +164,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/codebase-design/DESIGN-IT-TWICE.md": {
-    "source_sha256": "52b52e75655a27aea59c6966b410bac82448968ad46ef1ebb9f07c274e3ae010",
-    "target_sha256": "a6f24a100515a75d857dd7fac35bda6782d6b3fef4e567137a8caccedf18b0c4",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a",
+    "target_sha256": "769446ebdb5c704638b68ff2332a2f2d963e0c3f94f9ffaf07432aa9a0308c80",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -175,10 +175,7 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "post_review_changes": [
-      "仅添加 5 个原标题兼容锚点，见 anchors.json"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/codebase-design/agents/openai.yaml": {
     "source_sha256": "edebc9e4fcfe102114012575eaa9600b9b5fd08c311664f389c36e7bc717740f",
@@ -261,9 +258,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/domain-modeling/GLOSSARY-FORMAT.md": {
-    "source_sha256": "21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801",
-    "target_sha256": "c95ebd3eaaa1c6c41862c9ba32d07bbd6070aa5d78cf5cb8834ac3777a632c87",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6",
+    "target_sha256": "62f5fc6eee721effb151feef0c2d93d2a37635ee13772e371c6ba0f16f730191",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -281,10 +278,7 @@
         "method": "仅翻译自然语言的代码块；技术字面量由自动结构检查核对"
       }
     ],
-    "post_review_changes": [
-      "仅添加 4 个原标题兼容锚点，见 anchors.json"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/domain-modeling/agents/openai.yaml": {
     "source_sha256": "f6bf2aa996c6e6f53fdd0708e18a0d16a56aed8322cca59fedbe3c0d2c75f06b",
@@ -301,9 +295,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "docs/engineering/domain-modeling.md": {
-    "source_sha256": "c5bc4c5cc72814ab242e4a7bc411d44938ec758eba2fcb66a1fb4ebd7f048b37",
-    "target_sha256": "8c2f92277825854c68775459fcbc473f421949cd579b8c65ae3fcd1d08e44cd5",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "98016509b1ddb6b1898a38b69b9119852e97ec3ad1ff5d3ebc20daff62fa6b2e",
+    "target_sha256": "f6a5e7ea0e52365938ce45bb48c1710e502df5baddeb5f2c4d368f9f4a2a5b95",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -312,15 +306,12 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "post_review_changes": [
-      "仅添加 8 个原标题兼容锚点，见 anchors.json"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/productivity/grilling/SKILL.md": {
-    "source_sha256": "befdff1e27a1dfe2a294d5871169ac1afe16d983911daa4f32627514a48c1e15",
-    "target_sha256": "69e094f365d1e22a12bcb56014afae3e1b541483c5b4960fcb862ccc0c9ec01f",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2",
+    "target_sha256": "a5d63c7a1915dd98fa69a2350a4afa41ef333c03adb784eb4b8ffbda9cf8f771",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -334,7 +325,7 @@
         "method": "仅翻译自然语言的代码块；技术字面量由自动结构检查核对"
       }
     ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/productivity/grilling/agents/openai.yaml": {
     "source_sha256": "1411d7df7d99b7e621a1ff8283c8133cc2464be63d064e52d8ce169c6800ee9b",
@@ -614,9 +605,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "package.json": {
-    "source_sha256": "95475078ea00a7d064fed8e296ca6c18022240a0d826d8e63ae8401f2b148d6f",
-    "target_sha256": "e5cc64e6551cb1136ef7ae523b6a6975573a28a0199ffe5c33114be4ec8f202a",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "b11c6e189ce38687ebd6d0f7719d6e1d8c3350e2d8f0c935c32039ea5356d18b",
+    "target_sha256": "c5a641b15b9bae36dd631d990ccb9759d508998b24a050f9a118d350eea0279b",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -625,12 +616,12 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   ".claude-plugin/plugin.json": {
-    "source_sha256": "15a5a7227915917856ea019ad82584ee877309b5bc3cabfb86b83b7e2cc6e238",
-    "target_sha256": "a6f279473c14a7720a1e8ebe1b50a4e2b1d466dbe9057f312f28d89a3a93d8de",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "5ac658336404c0b09a7c3f6d754a649fd7721cf1b5c604c36c6d62a96e8c81f7",
+    "target_sha256": "a46b8f8e0a643a490f8c618514414d19a2ce46f562489da8198bfa31f97c8def",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -639,7 +630,7 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   ".claude-plugin/marketplace.json": {
     "source_sha256": "83e889fed719fc92dc17a4accc69beed7d6c28bc87ec064b515a90a030f72e13",
@@ -656,18 +647,18 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/research/SKILL.md": {
-    "source_sha256": "985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4",
-    "target_sha256": "5ba10f2027e12b24abd27bca3404666b3baad2587e984630a29b4aae531a4c26",
-    "review": "全文对照校对完成；research 后台委派、一手来源、单文件交付，以及上游嵌套问题均保留；merge 始终解决而不 abort、保留双方意图、检查后提交的要求未弱化。所有命令、路径、链接和模型名保留。",
+    "source_sha256": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
+    "target_sha256": "052bb0c677215534de26f3060d323a5204bb4686d04ecabc7024028a7d82bbc0",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
-      "全文逐段对照",
+      "全文及增量逐段对照",
       "前提及规范强度",
       "术语与触发词",
       "接口与固定字面量",
       "链接及代码块用途"
     ],
     "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/research/agents/openai.yaml": {
     "source_sha256": "9b4c470d63221c1f68f22df70b83e2f12401b317babe0d1b7b5f24a974474d0d",
@@ -774,9 +765,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/to-tickets/SKILL.md": {
-    "source_sha256": "56ec23c5b2782785d4e65bff9e315b6d3aeb4ef977c174a219e99489fada1995",
-    "target_sha256": "d619d7226f23b8321cb5d9e899ed02336da77d8b21d23a3d10f48c34ccfe63c9",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "c252f6c817b7063d3810800bd3f4778c4f1ade761a59ebcae9efc93c0285ff17",
+    "target_sha256": "72d9d6ce1b4aa272d1da25b70440a1a6a254ed43dc3da869db33dd630ffaa7ae",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -785,10 +776,7 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "post_review_changes": [
-      "仅添加 7 个原标题兼容锚点，见 anchors.json"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/to-tickets/agents/openai.yaml": {
     "source_sha256": "21bc6215fffcd7614e9f772bb1760e87cc5fc7dcc707e7d282bc9414267a6090",
@@ -875,9 +863,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/code-review/SKILL.md": {
-    "source_sha256": "09eb147f793e4647949edd32dbad278f0554dfb56e0d46b699cd4c2c55bf0357",
-    "target_sha256": "80c4ba817e8d4fc6bf8082ff84bf437a298361dfbb49902e49c74a9a2297d729",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd",
+    "target_sha256": "5578f3317294b667283029eff786f7497e65b346af15ade282a91b28283575bf",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -886,10 +874,7 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "post_review_changes": [
-      "仅添加 7 个原标题兼容锚点，见 anchors.json"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/code-review/agents/openai.yaml": {
     "source_sha256": "8229ca854e11dc8e6aef2131ee03f31fb1561cf905fab9ccc325180cf3331352",
@@ -1108,9 +1093,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/improve-codebase-architecture/SKILL.md": {
-    "source_sha256": "552240a5ab5cec6b67c15dd1ad6e9f6962b1bca6ce870059a8c2713760c20392",
-    "target_sha256": "5c4bc59d1af744223990b1743ba03bcbefa5113ff0f2a5100b31048ae83a20d8",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "35b03a3db61e0f5aa333ea59b54963e45a3d2ace6649b2ef4f9576603e2582a6",
+    "target_sha256": "fe735122220866580430affb047a619e47721f28f38921abf62e03922b25a793",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -1119,10 +1104,7 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "post_review_changes": [
-      "仅添加 5 个原标题兼容锚点，见 anchors.json"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/improve-codebase-architecture/HTML-REPORT.md": {
     "source_sha256": "581e8bb5a521e46bbda8ca7e19b15948bed882187108092ebb90c62513b77528",
@@ -1183,9 +1165,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/setup-matt-pocock-skills/SKILL.md": {
-    "source_sha256": "f148858ffb7f63c03c06fca06e6fdb1d91a35c6b293244b8fdfacd5f4cc028c4",
-    "target_sha256": "961aeaa1420bf288969a4b56fc8110803035363a6a94d96b697d98fc06bc6964",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "b01e05bfe8c323171275c6ceec78b12f1bd4c62dfd26c2cfe8be806d3883f1ed",
+    "target_sha256": "3a930652b8f78a3273f8f90737da709d33a556e02a256da16fea227eaf46a3e1",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -1199,10 +1181,7 @@
         "method": "仅翻译自然语言的代码块；技术字面量由自动结构检查核对"
       }
     ],
-    "post_review_changes": [
-      "仅添加 7 个原标题兼容锚点，见 anchors.json"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/setup-matt-pocock-skills/agents/openai.yaml": {
     "source_sha256": "9527de0110541c45712319025155aeab8dc7d77c6ed6e5e83271bab1851ab939",
@@ -1281,9 +1260,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md": {
-    "source_sha256": "f0653fe106dd8ee7b33be27bd7fe3104b40555896cb45f61997aed20467020c3",
-    "target_sha256": "1519f14a775d736e455004075848e7d1619a25f37f6b412c5ba659e2ac163562",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "6fdb3e9b00b7b0b115ecac3b1c00e3790f637f190abf598815368722c0a94692",
+    "target_sha256": "22403c3a697582392128eea11da28741a44758ce850c75842aa70b00a4ce9c1d",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -1292,15 +1271,12 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "post_review_changes": [
-      "仅添加 5 个原标题兼容锚点，见 anchors.json"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md": {
-    "source_sha256": "591a9e7057382aaccdfbed3f7ea3f2ad07e0cd29f012d18b82ee4e485fd81e24",
-    "target_sha256": "2ded3e613abca4d58eed573a455c049d42054c3a290f1c0f6e18df089508edd6",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "947602d33a80f98f939fb990995b8f95a3459b114b919c4221d08bd75d7cffe0",
+    "target_sha256": "a3c1a7a9fabc3c5939c1b232a85b148729469f4bb955cb188055a2fd78556e05",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -1309,10 +1285,7 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "post_review_changes": [
-      "仅添加 5 个原标题兼容锚点，见 anchors.json"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "docs/engineering/setup-matt-pocock-skills.md": {
     "source_sha256": "ee9a734b73a5c0cd851904fd073255248af7889ca8cb03b33f9207bf211227b6",
@@ -1523,9 +1496,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/wayfinder/SKILL.md": {
-    "source_sha256": "9be7b478c389605a24517d27752f278933588da97a1b5921b165f455edf4c5b7",
-    "target_sha256": "af5bc1546e6d5617f3c113eab2ab0ec2027ede7102a90656312555077ee61e83",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "0c9fa96791aebf3b7d654cf35c6aadde97d81f57c17b07d13b27c14d9c46561f",
+    "target_sha256": "01d39c4735cf0c1457d3eddbc913ad1a4a7b92c083fab91d6ce2038aa0bc7a8b",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -1543,10 +1516,7 @@
         "method": "仅翻译自然语言的代码块；技术字面量由自动结构检查核对"
       }
     ],
-    "post_review_changes": [
-      "仅添加 11 个原标题兼容锚点，见 anchors.json"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/wayfinder/agents/openai.yaml": {
     "source_sha256": "88bc81a11a6d52ac67aeaa76b8b619e387020d47c5133a4dd4927fd15c4ad073",
@@ -2018,9 +1988,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/implement-spec/SKILL.md": {
-    "source_sha256": "7a22dd2e60b8fcece478ced9d2533582adf3520d695acd3ab715341535c9e56d",
-    "target_sha256": "4ce703a75d7d777ff98b7b37bf6b28ae1c340452f3fd99166206e9f59f787b52",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "1993a473cec40ac85d081c112cdffdc63ec3267c2e412055ad09e013a2f623d1",
+    "target_sha256": "3e4b731134aad017354c75cfd8cb22f83c7a39f6c778ed576c52ac70b0942a61",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -2029,10 +1999,7 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "post_review_changes": [
-      "仅添加 1 个原标题兼容锚点，见 anchors.json"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/implement-spec/agents/openai.yaml": {
     "source_sha256": "fd41efb42c60c96320d6531be7e4bf15cbf5518cd652d57dff27ccffa46988e9",
@@ -2340,8 +2307,8 @@
   },
   "README.md": {
     "source_sha256": "345041d56cf1411b6b3ca1cc54014d26c563890f817f4cb9e2cb193dcd771a3e",
-    "target_sha256": "1573137558f4755fe25d96d3f590285e13cd2c9b64aec3fcb9445c3ca94f9e2e",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "target_sha256": "8f0ff70fdb0aa87e4932a0bf811ab0b0730f33da987a5b9904ca27869d45ea71",
+    "review": "2026-11-28：仅更新顶部中文声明的冻结提交 SHA 至 bbadaa631c37af594e5a05c9cefacd9956136b18；其余内容沿用已校对译文。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -2378,12 +2345,12 @@
     "post_review_changes": [
       "仅添加 14 个原标题兼容锚点，见 anchors.json"
     ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "CLAUDE.md": {
-    "source_sha256": "cd5ad06f3a1f8aa7548e749b12e85f6c2bc4d3911e25853eea3d4324ad742dcb",
-    "target_sha256": "7c016bdb20bc413317c1460a840ec87254a55444df4843de4e45bc23c6c6a9b0",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "49be3ee6ecd6122a75cd9db494a5b8f0eda3c2b472ddef184ac09d99834ad6b2",
+    "target_sha256": "8f11c6c0cb8d338eda64395f2109ea1a12dc1df0c88a3bc900119f51816d06ba",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -2392,10 +2359,7 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "post_review_changes": [
-      "2026-10-11 终检：同步源文新增的内联代码标记，并核对自然语言表头引用。"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "GLOSSARY.md": {
     "source_sha256": "4b5291aae26ee0cca5ee31c20b4652d3988a063b2348ed48a751ce9c660a5614",
@@ -2466,9 +2430,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/in-progress/README.md": {
-    "source_sha256": "740e1d097748d68ebc00cb98de7b2dadbbac0e714af37a0d6a251819c0073584",
-    "target_sha256": "cca19bff4c49c5cd70a27b2ad32e6795d84e66a54d5eacabd7e377b14e6bd2f3",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "9f413fdefba0eb7c1a8427fbdaeaaf7898ee95d15470290d0b5df75de56e18d7",
+    "target_sha256": "8a449460594c6fb5fd131b38f7bbdc724dce42afaeec51ef0832ca1d520a6aa7",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -2482,10 +2446,7 @@
         "method": "原样代码块"
       }
     ],
-    "post_review_changes": [
-      "仅添加 1 个原标题兼容锚点，见 anchors.json"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/deprecated/README.md": {
     "source_sha256": "8b2009e31b7353f318a4321901b1141377e4d395f092934bacde7e9c5b070e26",
@@ -2688,9 +2649,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "CHANGELOG.md": {
-    "source_sha256": "d1fc00f3751b6ef35935251dd461fb126381631be277aec1d21edd485b4ae89a",
-    "target_sha256": "6ece2f0f6e1d1dc21226cdb6a6e65b18d81882002a1ef73b3bdf3cdf120d9c73",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "4428dd2711eb5e51ae8bca7a55a1144e3afd5805afb96c9480faa1081b77622e",
+    "target_sha256": "77535bce291cbaf9e41ac2c90e2974c0b735c48f73bdbaef74a177fafadfd61e",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -2708,239 +2669,12 @@
         "method": "原样代码块"
       }
     ],
-    "post_review_changes": [
-      "仅添加 13 个原标题兼容锚点，见 anchors.json"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/ask-matt-read-skill-first.md": {
-    "source_sha256": "a9a8434022e8ba4334c41f80f8f01a04f4a6cd19b8f9b9415f6ab67922979e08",
-    "target_sha256": "2a3dd629718294010fab2e964ac3b8c2c5a7f82b0bf50e000c67b9a78ae44862",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/code-review-standards-and-subagents.md": {
-    "source_sha256": "c5fb24a1b485436d13a67513d4386705d6a2191685d1e71d521c3083b1157de4",
-    "target_sha256": "fa825a6d54258e4029be67c9d13b3129f4e0941c8634c627a960721f764507e7",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/diagnosing-bugs-prove-mutation.md": {
-    "source_sha256": "644051db39329181784bd1e403520b32c3e5e0a04f9421ae21dc2f52e33a4f08",
-    "target_sha256": "bdaa7aa2b4ca6ba4294d8939fa67440e1f6264cd94f88af5664a234a89662b81",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/github-tracker-external-pr-list.md": {
-    "source_sha256": "68ee9e72fe623788e5f43dafaa8ba7fee68369ac994f1404fe6dbd9381f0caf6",
-    "target_sha256": "bd2f613026c958311abd66b6703d113e45c0de643d4a273e7b662c615421f1ba",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/grilling-yes-accepts-recommendation.md": {
-    "source_sha256": "434cfe97ec2d4dbe2ca7ab004c55a46a8db6ee08228299161ad24b5e186422af",
-    "target_sha256": "b263e8cb41384ebb7232ab56ffa05cded1add567d6387f40ffe0a8b675cba462",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/handoff-temp-dir.md": {
-    "source_sha256": "757c5b99ee36b11040294daa37bda957e7ebe30e1fa0c5114dc5bcfa561ac55a",
-    "target_sha256": "fbafa0d84a610c9f80e391409da7356368e6057ec84bd194625a46bf670ed77c",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/implement-skill-tool-wording.md": {
-    "source_sha256": "8c1dd792b7d2880778fe21d2e921db657cb206293fdd01c1f8069c379c60a5c1",
-    "target_sha256": "231532e493eb86077d1c4a40ba9f5c10ea8c46e565981d99477d27916d8826b3",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/implement-ticket-reference.md": {
-    "source_sha256": "16d871f6ef8194ce116cc1685b06374affa38cde41ab9c5a7eb3691f9ebe0b07",
-    "target_sha256": "a8804bef7c9ffff17bd78247a200e3f25e9b56856ba34c0c93aacb975ba5a963",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/setup-tracker-fixes.md": {
-    "source_sha256": "e42b94eb34df86c315f91a4164b3ae132398a142eb2c56b9f4482d1c2b0244ac",
-    "target_sha256": "7890cb13d7d77d6a04cd5d2387f87fc9770b0fde0a9943dae7e7e7c621c539e3",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/tdd-seam-tradeoffs.md": {
-    "source_sha256": "403a418164dd58068949b26e0fd0d32bf40e5082334e127e540783159cb04f33",
-    "target_sha256": "610aed490fa9f1c6f2f23f60e27fa9a85519628109fef5b490dc642a046185ee",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/teach-quiz-answer-position.md": {
-    "source_sha256": "23998e0c26d91a7c0fab1b20f3504af1d131ff56117493b4739aa676afd5732a",
-    "target_sha256": "5a3124114446f08014c18d43c2621b86afcddaf2a6a60e48c9d3cc4b25d2d06b",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/teach-workspace-root.md": {
-    "source_sha256": "444f6b2cf0e39057200ad91260bac553bd41a954ca47aa7014e6b11520c3a801",
-    "target_sha256": "e3f9a689dcdf1123fe45126b7332f5c78f8d1c990f5a476950d25304889cefc2",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/to-tickets-sub-issues.md": {
-    "source_sha256": "004c4f10285ffcd6e6c80509046ca50057a8791e1701dfaf60b6385ce4a28a41",
-    "target_sha256": "690f9ac4f3b6a08c21ac674afea7623abaf8e9bd2f0cdb0254179d06a36e5380",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/wayfinder-labels-refs-research-prs.md": {
-    "source_sha256": "eb40737504c340c3795b6cc9854282f680b65b4ff8771812c3316c54100cf915",
-    "target_sha256": "b0fba578f4f07791dcdc7078700ef0f0fb7375fb0e79b43042d9438b87ba7517",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/wizard-template-fixes-2.md": {
-    "source_sha256": "39b8d00c160176be980e5796964199dbdc94d264a23e9b838c29e9d1b775ae77",
-    "target_sha256": "7fdf7f363974aacf9c2301db0005a70a60b4f10571283b2a07da0d6487a99579",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
-  },
-  ".changeset/wizard-template-fixes.md": {
-    "source_sha256": "1bd42c9701b035d9e658325eb0cc1ad2ec3fdf7145af287e7fa702ecb86b1e99",
-    "target_sha256": "b0da4d556d263f4b03c63e3441487d58a6be197bd2b8e6a48708cfeb031d8db6",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
-    "checks": [
-      "全文及增量逐段对照",
-      "前提及规范强度",
-      "术语与触发词",
-      "接口与固定字面量",
-      "链接及代码块用途"
-    ],
-    "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   ".github/ISSUE_TEMPLATE/bug.yml": {
-    "source_sha256": "c80f1a2a403e9df89be8d2ae705f72d4b2234e7d9faa14d2f43dd9081205e735",
-    "target_sha256": "5b860c7aa7b9161a571280d7b6f707355ce68365680c6214b432beaf92e13c94",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "bbf8c6e46290feab2d298e5ca13a1e1af403c8051343de39cb33529718c244c3",
+    "target_sha256": "6758684a74bbf9eff5a14ae4540fcac007ae63d98f27986e0da1f30a6fa5b1b4",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -2949,12 +2683,12 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   ".github/ISSUE_TEMPLATE/config.yml": {
-    "source_sha256": "28bccadc3e34198eb01e7cd368db628b7b528a69f11a86e6d08577e969e56a99",
-    "target_sha256": "297156db3e38923db8b527637ad90080ae464149423b719b7e3b6a9e4ff0b4c7",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "4372780a68fc043d0e44bed3f72595d8535d0da45c3fb69bed0145f18d294239",
+    "target_sha256": "52cfb292d6c2b6cb2315cc94c371a1880a498625902a2a0b1df0d3596b5e74a8",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -2963,12 +2697,12 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   ".github/ISSUE_TEMPLATE/idea.yml": {
-    "source_sha256": "fe1f9d7efcfd0062e467bf4783787f53bf6e01322c89c226ff2048abcd3f9bd0",
-    "target_sha256": "5371eac0b0222cf8c6146cc4267f5295cf60df3e0f0c1f029e5b67a16e63e2bc",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "d1b0abae1798dd787499fe1b5676c0eb949a08517a4fce2514096682d4988568",
+    "target_sha256": "e56d21cc98ff75203c0e5d73af7520f71cb411193f1c455ad6bc829d28db76c8",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -2977,7 +2711,7 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   ".out-of-scope/frozen-misc-skills.md": {
     "source_sha256": "df55c265d366a5365437c8402bfc6376f0095b4d2d0d9772abaae4dfb731db4e",
@@ -3185,9 +2919,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/in-progress/chief-of-staff/SKILL.md": {
-    "source_sha256": "6cc6e47ab5022f3e45e5be0fedbb0f6e645f4f0190d6b0c51c7cd60c2d7c1d98",
-    "target_sha256": "d338c9a6d6b5a17e5dfe4afb0980202257b142dca4f0ed4700b6520197eba341",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "1f508d8ebbdbad8704bb24c5016094897a4ebbfe5804e370434b5e5fbeb59c4a",
+    "target_sha256": "668655d84cf026120cebb09fa3f375fcfccda8adebcc3dd51844d1914ab2752c",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -3196,15 +2930,12 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "post_review_changes": [
-      "仅添加 3 个原标题兼容锚点，见 anchors.json"
-    ],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/in-progress/chief-of-staff/agents/openai.yaml": {
-    "source_sha256": "c0f68ed9da6977adc97a791be3bb0830d301b2d27f9c635d92d6f325bffefb83",
-    "target_sha256": "ee5a04eb60966f079b9f7fa821ef66900a1e6f99b179fe5cef320b7a67467b77",
-    "review": "2026-10-11：对照 1.2.3 至 1.3.1 的逐行差分翻译；新增页面全文逐段校对，未改变语义的编辑性调整沿用已校对译文；核对路径迁移、规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "711e33a57dfcf5fe5ea611f360e0b59a6b3aad4ef8bc5c229d566490d7303ab5",
+    "target_sha256": "71e1cbe74118b88e2779d4b3f8efc4ad33d41a6bccefb6a153405a8546578f2b",
+    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -3213,6 +2944,216 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  ".changeset/chief-of-staff-delegate-remember.md": {
+    "source_sha256": "1f2d329b8b2649fcacd0ef3612efbdcbc96dddf920a104aef2fa7233565daba0",
+    "target_sha256": "8cf423f594a13a2afe6a4e27c14df55486cc39d80983936f1017f663b89e870d",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  ".changeset/chief-of-staff-shared-wiki-procedures.md": {
+    "source_sha256": "8d9357b55a16c2069344b662680f9d1bd8f6bdda08c0fc0fe107231e7924d48f",
+    "target_sha256": "75f89bf3eff931260fc51a70d61424cca3c21ec068964fc9592d4be715299398",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  ".changeset/chief-of-staff-soften.md": {
+    "source_sha256": "950bcae79519b8a06f3c8eedd80d7638f8f8d443f07969011d2ddee915ff7dc6",
+    "target_sha256": "705917176a9e164eddb574d9d4f94ee2c05d03bd9f9be692b683a07247919df7",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  ".changeset/glossary-bold-terms.md": {
+    "source_sha256": "b44b322809802282075afa7d77473002237f9e1ec0acc7c41f5134601583415d",
+    "target_sha256": "b0d2e18d0db52e89e35295f6d4ad75f2a72dc60eeb4816f27f62e1d9b2418837",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  ".changeset/implementer-fresh-per-ticket.md": {
+    "source_sha256": "2e9ff9079f13ec03f6ad818d3d055e6069e84365967842d3dd1626a650a55de0",
+    "target_sha256": "befe45a581b33a250cbffffc15f083df42811c3024ff5ce49d54ca92dbbf9a1b",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  ".changeset/software-factory-frontmatter.md": {
+    "source_sha256": "817266c5aff97526c48b058c65a47bfbb9aca7dfee12b586d25f3921e5126195",
+    "target_sha256": "09f65327bb2bf52b92dcb27337e49cc43b3257cec1d3f7f5027024e0747ed77e",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  ".changeset/software-factory-skill.md": {
+    "source_sha256": "6ac1c31b0e5ad092b29e678daf24d03bcf75052d09f8a53bf2e7cdedd9a19fe5",
+    "target_sha256": "d566de3cb9bb54f6722487a738369933467c75545a87af5d111bfb6a36d2e116",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  ".changeset/to-tickets-parent-title.md": {
+    "source_sha256": "d4c35fa387f888ff977c6d860400dd2aff7fb1f136ebf8104b2f77e3aa6a46da",
+    "target_sha256": "db6b712a3c9422e57d3e4ce116eed15aeaa94c975a93a73b5d8f3eb45f1270e2",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  "CONTRIBUTING.md": {
+    "source_sha256": "4d0051793d0c73d0ae5f892cad1dc32030d839c4cd31b0496985f18b44cebfcf",
+    "target_sha256": "dd8d61fb6e3525a29f374b9cc35551224945a69218ed1e69caba2d51b22f397f",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  "skills/in-progress/software-factory/EXAMPLE-TASKS.md": {
+    "source_sha256": "31c73748cd47b040fb11737f47634bba63b32cc6680000a9b22b6bc898155e49",
+    "target_sha256": "4cad9ac7b93d2a4931c154be8f5b6572b15bb325829768d762f8a4f31814f503",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  "skills/in-progress/software-factory/GIT-HOSTS.md": {
+    "source_sha256": "f6b453cd0b1601c329dcfbffcb4added077683a4b777c819530ff0a940b1147f",
+    "target_sha256": "1844c932d53df2497e8631035ec353c4b11e50b60949cbff4bf4bdda6af67d29",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  "skills/in-progress/software-factory/OBSERVABILITY-PLATFORMS.md": {
+    "source_sha256": "c3bd68e1bd105ccdda407a7aa909807131a20117bbf510d1ad0cfefffa25cb4c",
+    "target_sha256": "ea12244b215a5af27e1e6e6cef4de0b96c99747cfa3dee93d41bd2e9d19521f7",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  "skills/in-progress/software-factory/RUNNERS.md": {
+    "source_sha256": "85aacfb9acac67948c1659562d60b52c2a13936faddd24de26c9094b35ff70e7",
+    "target_sha256": "79b778842563d06f93ba265774cadca10d18060245ee90fecf0ea9d02e383fb5",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  "skills/in-progress/software-factory/SKILL.md": {
+    "source_sha256": "567326e926d5bab0548aad11effaa6aef3d4dfa1ed385af22413628f49a48285",
+    "target_sha256": "a90609ea65c3287795a3f225ca124c3b0f4cbb7c46209dea61219c6172201076",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  "skills/in-progress/software-factory/TICKET-TRACKERS.md": {
+    "source_sha256": "4b68a198d6c1a6d47f9ad7eb1f02cc3e60778a2b1610f8b2ac23f72230d575b2",
+    "target_sha256": "2de78c7ab8f5401254402f7b1fe2103b00075b98a4e5d3ec38bd108bee29dcc1",
+    "review": "2026-11-28：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   }
 }

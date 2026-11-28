@@ -2,8 +2,8 @@
   "source_repository": "mattpocock/skills",
   "target_repository": "kabda/mattpocock-skills-cn",
   "source_path": "/Users/zxj/Developer/open-source/skills",
-  "source_commit": "49dd158d1076134a641b33efb035946536778336",
-  "source_tree": "3ce485319972aae46dec0c2ac34cf4a7f28f7414",
+  "source_commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+  "source_tree": "35c89b525b28cea0e9781247565dbeacdcda54cd",
   "source_initial_status": "",
   "existing_files": {
     "wiki/translation-goal.html": "a31327e6640477d955d50041e4d84712b4c4301b2a210945003419a734454f99",
@@ -31,7 +31,8 @@
     "docs/localization/upstream-1.3.1.md",
     "wiki/upstream-1.3.1.html",
     "docs/localization/weekly-sync-prompt.md",
-    "docs/localization/upstream-sync.md"
+    "docs/localization/upstream-sync.md",
+    "docs/localization/validation-1.3.1.md"
   ],
   "mutable_json_paths": {
     ".claude-plugin/plugin.json": [
@@ -119,30 +120,6 @@
       "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
     },
     {
-      "path": ".changeset/ask-matt-read-skill-first.md",
-      "mode": "100644",
-      "source_blob": "9f2178ee8db7c4d7dcc5e0d87c3f2a0d8287ee8e",
-      "source_sha256": "a9a8434022e8ba4334c41f80f8f01a04f4a6cd19b8f9b9415f6ab67922979e08",
-      "category": ".changeset",
-      "method": "全文翻译",
-      "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
-      "status": "已验证",
-      "validated_target_sha256": "2a3dd629718294010fab2e964ac3b8c2c5a7f82b0bf50e000c67b9a78ae44862",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
-    },
-    {
-      "path": ".changeset/code-review-standards-and-subagents.md",
-      "mode": "100644",
-      "source_blob": "b0d1563e17cf1284b8aa2608ab2b55e097ff40f9",
-      "source_sha256": "c5fb24a1b485436d13a67513d4386705d6a2191685d1e71d521c3083b1157de4",
-      "category": ".changeset",
-      "method": "全文翻译",
-      "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
-      "status": "已验证",
-      "validated_target_sha256": "fa825a6d54258e4029be67c9d13b3129f4e0941c8634c627a960721f764507e7",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
-    },
-    {
       "path": ".changeset/config.json",
       "mode": "100644",
       "source_blob": "06c7350518b33bdaedd0eae254f75fd887f16963",
@@ -155,172 +132,100 @@
       "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
     },
     {
-      "path": ".changeset/diagnosing-bugs-prove-mutation.md",
+      "path": ".changeset/chief-of-staff-delegate-remember.md",
       "mode": "100644",
-      "source_blob": "75fc13166f988eefdc3902d5cad077c13e11d9c6",
-      "source_sha256": "644051db39329181784bd1e403520b32c3e5e0a04f9421ae21dc2f52e33a4f08",
+      "source_blob": "60fd06ba12af87627f046dcd9b1f1fecb16e9da3",
+      "source_sha256": "1f2d329b8b2649fcacd0ef3612efbdcbc96dddf920a104aef2fa7233565daba0",
       "category": ".changeset",
       "method": "全文翻译",
       "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
       "status": "已验证",
-      "validated_target_sha256": "bdaa7aa2b4ca6ba4294d8939fa67440e1f6264cd94f88af5664a234a89662b81",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "8cf423f594a13a2afe6a4e27c14df55486cc39d80983936f1017f663b89e870d"
     },
     {
-      "path": ".changeset/github-tracker-external-pr-list.md",
+      "path": ".changeset/chief-of-staff-shared-wiki-procedures.md",
       "mode": "100644",
-      "source_blob": "86f5992735ab0cb1474fdd4f4555242d908ba70a",
-      "source_sha256": "68ee9e72fe623788e5f43dafaa8ba7fee68369ac994f1404fe6dbd9381f0caf6",
+      "source_blob": "d585a36631cb75c0f7d4820d72915a5701dddfb9",
+      "source_sha256": "8d9357b55a16c2069344b662680f9d1bd8f6bdda08c0fc0fe107231e7924d48f",
       "category": ".changeset",
       "method": "全文翻译",
       "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
       "status": "已验证",
-      "validated_target_sha256": "bd2f613026c958311abd66b6703d113e45c0de643d4a273e7b662c615421f1ba",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "75f89bf3eff931260fc51a70d61424cca3c21ec068964fc9592d4be715299398"
     },
     {
-      "path": ".changeset/grilling-yes-accepts-recommendation.md",
+      "path": ".changeset/chief-of-staff-soften.md",
       "mode": "100644",
-      "source_blob": "e188254a21cd49bf17cf471fc3c36d7f837734b6",
-      "source_sha256": "434cfe97ec2d4dbe2ca7ab004c55a46a8db6ee08228299161ad24b5e186422af",
+      "source_blob": "b5326a9fbaf7b17d5975c8a79a6e17de27e0f44b",
+      "source_sha256": "950bcae79519b8a06f3c8eedd80d7638f8f8d443f07969011d2ddee915ff7dc6",
       "category": ".changeset",
       "method": "全文翻译",
       "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
       "status": "已验证",
-      "validated_target_sha256": "b263e8cb41384ebb7232ab56ffa05cded1add567d6387f40ffe0a8b675cba462",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "705917176a9e164eddb574d9d4f94ee2c05d03bd9f9be692b683a07247919df7"
     },
     {
-      "path": ".changeset/handoff-temp-dir.md",
+      "path": ".changeset/glossary-bold-terms.md",
       "mode": "100644",
-      "source_blob": "ed2b3c36bc269e59b861c035106572c778d658a8",
-      "source_sha256": "757c5b99ee36b11040294daa37bda957e7ebe30e1fa0c5114dc5bcfa561ac55a",
+      "source_blob": "4e3a7cb902b5f5af6ef911ad3ffe6b740ef871a0",
+      "source_sha256": "b44b322809802282075afa7d77473002237f9e1ec0acc7c41f5134601583415d",
       "category": ".changeset",
       "method": "全文翻译",
       "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
       "status": "已验证",
-      "validated_target_sha256": "fbafa0d84a610c9f80e391409da7356368e6057ec84bd194625a46bf670ed77c",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "b0d2e18d0db52e89e35295f6d4ad75f2a72dc60eeb4816f27f62e1d9b2418837"
     },
     {
-      "path": ".changeset/implement-skill-tool-wording.md",
+      "path": ".changeset/implementer-fresh-per-ticket.md",
       "mode": "100644",
-      "source_blob": "ec6dfaa3479c4cf13e7fc5edbf7a06fc253c4d29",
-      "source_sha256": "8c1dd792b7d2880778fe21d2e921db657cb206293fdd01c1f8069c379c60a5c1",
+      "source_blob": "ac08d503310bbecd29caa95b8cce05bd3f160b2d",
+      "source_sha256": "2e9ff9079f13ec03f6ad818d3d055e6069e84365967842d3dd1626a650a55de0",
       "category": ".changeset",
       "method": "全文翻译",
       "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
       "status": "已验证",
-      "validated_target_sha256": "231532e493eb86077d1c4a40ba9f5c10ea8c46e565981d99477d27916d8826b3",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "befe45a581b33a250cbffffc15f083df42811c3024ff5ce49d54ca92dbbf9a1b"
     },
     {
-      "path": ".changeset/implement-ticket-reference.md",
+      "path": ".changeset/software-factory-frontmatter.md",
       "mode": "100644",
-      "source_blob": "e171339a670b70f5c864b8a0315cc90ef16c7dd0",
-      "source_sha256": "16d871f6ef8194ce116cc1685b06374affa38cde41ab9c5a7eb3691f9ebe0b07",
+      "source_blob": "f291db8f4b3fbe8883921f20f4f3b2fa1b739e57",
+      "source_sha256": "817266c5aff97526c48b058c65a47bfbb9aca7dfee12b586d25f3921e5126195",
       "category": ".changeset",
       "method": "全文翻译",
       "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
       "status": "已验证",
-      "validated_target_sha256": "a8804bef7c9ffff17bd78247a200e3f25e9b56856ba34c0c93aacb975ba5a963",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "09f65327bb2bf52b92dcb27337e49cc43b3257cec1d3f7f5027024e0747ed77e"
     },
     {
-      "path": ".changeset/setup-tracker-fixes.md",
+      "path": ".changeset/software-factory-skill.md",
       "mode": "100644",
-      "source_blob": "1a87b509f26e941f027662090de297f80293e2bc",
-      "source_sha256": "e42b94eb34df86c315f91a4164b3ae132398a142eb2c56b9f4482d1c2b0244ac",
+      "source_blob": "0af455018c4e0a2deb28dcbc581a024bea93f853",
+      "source_sha256": "6ac1c31b0e5ad092b29e678daf24d03bcf75052d09f8a53bf2e7cdedd9a19fe5",
       "category": ".changeset",
       "method": "全文翻译",
       "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
       "status": "已验证",
-      "validated_target_sha256": "7890cb13d7d77d6a04cd5d2387f87fc9770b0fde0a9943dae7e7e7c621c539e3",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "d566de3cb9bb54f6722487a738369933467c75545a87af5d111bfb6a36d2e116"
     },
     {
-      "path": ".changeset/tdd-seam-tradeoffs.md",
+      "path": ".changeset/to-tickets-parent-title.md",
       "mode": "100644",
-      "source_blob": "5c9f66c5890965551063bcdbc9f7644be12732d2",
-      "source_sha256": "403a418164dd58068949b26e0fd0d32bf40e5082334e127e540783159cb04f33",
+      "source_blob": "44fadb1f4d8dfa96c284cc5517fd42fc19c067db",
+      "source_sha256": "d4c35fa387f888ff977c6d860400dd2aff7fb1f136ebf8104b2f77e3aa6a46da",
       "category": ".changeset",
       "method": "全文翻译",
       "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
       "status": "已验证",
-      "validated_target_sha256": "610aed490fa9f1c6f2f23f60e27fa9a85519628109fef5b490dc642a046185ee",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
-    },
-    {
-      "path": ".changeset/teach-quiz-answer-position.md",
-      "mode": "100644",
-      "source_blob": "7bbb0a5b65806d09b6b9adc680290da2dd4ccef3",
-      "source_sha256": "23998e0c26d91a7c0fab1b20f3504af1d131ff56117493b4739aa676afd5732a",
-      "category": ".changeset",
-      "method": "全文翻译",
-      "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
-      "status": "已验证",
-      "validated_target_sha256": "5a3124114446f08014c18d43c2621b86afcddaf2a6a60e48c9d3cc4b25d2d06b",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
-    },
-    {
-      "path": ".changeset/teach-workspace-root.md",
-      "mode": "100644",
-      "source_blob": "8f763a9878f9e67ed9d9d16bbfab1fa3961368cb",
-      "source_sha256": "444f6b2cf0e39057200ad91260bac553bd41a954ca47aa7014e6b11520c3a801",
-      "category": ".changeset",
-      "method": "全文翻译",
-      "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
-      "status": "已验证",
-      "validated_target_sha256": "e3f9a689dcdf1123fe45126b7332f5c78f8d1c990f5a476950d25304889cefc2",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
-    },
-    {
-      "path": ".changeset/to-tickets-sub-issues.md",
-      "mode": "100644",
-      "source_blob": "cc9099b79ce0fd683aea3f668c3a18567f723f79",
-      "source_sha256": "004c4f10285ffcd6e6c80509046ca50057a8791e1701dfaf60b6385ce4a28a41",
-      "category": ".changeset",
-      "method": "全文翻译",
-      "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
-      "status": "已验证",
-      "validated_target_sha256": "690f9ac4f3b6a08c21ac674afea7623abaf8e9bd2f0cdb0254179d06a36e5380",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
-    },
-    {
-      "path": ".changeset/wayfinder-labels-refs-research-prs.md",
-      "mode": "100644",
-      "source_blob": "20a016909bec5b1d76e6d8080804cab4c19adf82",
-      "source_sha256": "eb40737504c340c3795b6cc9854282f680b65b4ff8771812c3316c54100cf915",
-      "category": ".changeset",
-      "method": "全文翻译",
-      "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
-      "status": "已验证",
-      "validated_target_sha256": "b0fba578f4f07791dcdc7078700ef0f0fb7375fb0e79b43042d9438b87ba7517",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
-    },
-    {
-      "path": ".changeset/wizard-template-fixes-2.md",
-      "mode": "100644",
-      "source_blob": "937cf02dad5aa6379b6acb458b8c2d0790601457",
-      "source_sha256": "39b8d00c160176be980e5796964199dbdc94d264a23e9b838c29e9d1b775ae77",
-      "category": ".changeset",
-      "method": "全文翻译",
-      "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
-      "status": "已验证",
-      "validated_target_sha256": "7fdf7f363974aacf9c2301db0005a70a60b4f10571283b2a07da0d6487a99579",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
-    },
-    {
-      "path": ".changeset/wizard-template-fixes.md",
-      "mode": "100644",
-      "source_blob": "d7e4dce2d14d63ba5199dae424c1ed441a3da417",
-      "source_sha256": "1bd42c9701b035d9e658325eb0cc1ad2ec3fdf7145af287e7fa702ecb86b1e99",
-      "category": ".changeset",
-      "method": "全文翻译",
-      "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
-      "status": "已验证",
-      "validated_target_sha256": "b0da4d556d263f4b03c63e3441487d58a6be197bd2b8e6a48708cfeb031d8db6",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "db6b712a3c9422e57d3e4ce116eed15aeaa94c975a93a73b5d8f3eb45f1270e2"
     },
     {
       "path": ".claude-plugin/marketplace.json",
@@ -337,50 +242,50 @@
     {
       "path": ".claude-plugin/plugin.json",
       "mode": "100644",
-      "source_blob": "4f5ee1cc3ca58cad722dc5f1fe083ac9926d33bf",
-      "source_sha256": "15a5a7227915917856ea019ad82584ee877309b5bc3cabfb86b83b7e2cc6e238",
+      "source_blob": "c4d506e7313e47a225263f8ea882f83b3dff1bf9",
+      "source_sha256": "5ac658336404c0b09a7c3f6d754a649fd7721cf1b5c604c36c6d62a96e8c81f7",
       "category": ".claude-plugin",
       "method": "部分字段翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "a6f279473c14a7720a1e8ebe1b50a4e2b1d466dbe9057f312f28d89a3a93d8de",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "a46b8f8e0a643a490f8c618514414d19a2ce46f562489da8198bfa31f97c8def"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/bug.yml",
       "mode": "100644",
-      "source_blob": "e63032ad38bf970bf320ba94c24e68fae86c6866",
-      "source_sha256": "c80f1a2a403e9df89be8d2ae705f72d4b2234e7d9faa14d2f43dd9081205e735",
+      "source_blob": "4dc45eddb9232f96c3479157715cb1f23e6cf0ca",
+      "source_sha256": "bbf8c6e46290feab2d298e5ca13a1e1af403c8051343de39cb33529718c244c3",
       "category": ".github",
       "method": "部分字段翻译",
       "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
       "status": "已验证",
-      "validated_target_sha256": "5b860c7aa7b9161a571280d7b6f707355ce68365680c6214b432beaf92e13c94",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "6758684a74bbf9eff5a14ae4540fcac007ae63d98f27986e0da1f30a6fa5b1b4"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/config.yml",
       "mode": "100644",
-      "source_blob": "9bebabba0b404eaf0a44d08711237f550af4c35b",
-      "source_sha256": "28bccadc3e34198eb01e7cd368db628b7b528a69f11a86e6d08577e969e56a99",
+      "source_blob": "7dd35650309c7282d1502226d6b63f90873f1875",
+      "source_sha256": "4372780a68fc043d0e44bed3f72595d8535d0da45c3fb69bed0145f18d294239",
       "category": ".github",
       "method": "部分字段翻译",
       "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
       "status": "已验证",
-      "validated_target_sha256": "297156db3e38923db8b527637ad90080ae464149423b719b7e3b6a9e4ff0b4c7",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "52cfb292d6c2b6cb2315cc94c371a1880a498625902a2a0b1df0d3596b5e74a8"
     },
     {
       "path": ".github/ISSUE_TEMPLATE/idea.yml",
       "mode": "100644",
-      "source_blob": "2734c8c612887f1d4c17aaf1b24215b3039557cf",
-      "source_sha256": "fe1f9d7efcfd0062e467bf4783787f53bf6e01322c89c226ff2048abcd3f9bd0",
+      "source_blob": "27840c9acb81f91cc6b8d394a5b9273d668cc602",
+      "source_sha256": "d1b0abae1798dd787499fe1b5676c0eb949a08517a4fce2514096682d4988568",
       "category": ".github",
       "method": "部分字段翻译",
       "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
       "status": "已验证",
-      "validated_target_sha256": "5371eac0b0222cf8c6146cc4267f5295cf60df3e0f0c1f029e5b67a16e63e2bc",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "e56d21cc98ff75203c0e5d73af7520f71cb411193f1c455ad6bc829d28db76c8"
     },
     {
       "path": ".github/workflows/needs-info.yml",
@@ -419,6 +324,18 @@
       "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
     },
     {
+      "path": ".github/workflows/check.yml",
+      "mode": "100644",
+      "source_blob": "6c19e6b9ca1de1feb13b5115bfbae7c0d9087b6a",
+      "source_sha256": "34d6b0fdd267aa03f427e449275aa7bc31ffbe97086ab02c172a5a64b702f6d9",
+      "category": ".github",
+      "method": "原样保留",
+      "preserve_reason": "保留可执行代码、配置、许可证或符号链接契约",
+      "status": "已验证",
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "34d6b0fdd267aa03f427e449275aa7bc31ffbe97086ab02c172a5a64b702f6d9"
+    },
+    {
       "path": ".gitignore",
       "mode": "100644",
       "source_blob": "98dd2d8dd55043ee7a28c5ecbf08cc6a18afacaf",
@@ -429,6 +346,18 @@
       "status": "已验证",
       "validated_target_sha256": "a7e7370254fc919ab78ddf61e0e3763b80ea7ade18863c6650c329da44b8ec7b",
       "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "mode": "100644",
+      "source_blob": "5895f1e8ac654a9c477243b187cbe901cd614d72",
+      "source_sha256": "4d0051793d0c73d0ae5f892cad1dc32030d839c4cd31b0496985f18b44cebfcf",
+      "category": "根目录",
+      "method": "全文翻译",
+      "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
+      "status": "已验证",
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "dd8d61fb6e3525a29f374b9cc35551224945a69218ed1e69caba2d51b22f397f"
     },
     {
       "path": ".out-of-scope/frozen-misc-skills.md",
@@ -553,26 +482,26 @@
     {
       "path": "CHANGELOG.md",
       "mode": "100644",
-      "source_blob": "5784f6c9f5412f9e9235d2972231244c920976cd",
-      "source_sha256": "d1fc00f3751b6ef35935251dd461fb126381631be277aec1d21edd485b4ae89a",
+      "source_blob": "9b5f3e1d011ec22c7039d20ffd33422b5acc0656",
+      "source_sha256": "4428dd2711eb5e51ae8bca7a55a1144e3afd5805afb96c9480faa1081b77622e",
       "category": "根目录",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "6ece2f0f6e1d1dc21226cdb6a6e65b18d81882002a1ef73b3bdf3cdf120d9c73",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "77535bce291cbaf9e41ac2c90e2974c0b735c48f73bdbaef74a177fafadfd61e"
     },
     {
       "path": "CLAUDE.md",
       "mode": "100644",
-      "source_blob": "fc5db874293f5e307ebee3f8ca5bd5409d5ea329",
-      "source_sha256": "cd5ad06f3a1f8aa7548e749b12e85f6c2bc4d3911e25853eea3d4324ad742dcb",
+      "source_blob": "cc3dbb34289bc045a896675bc71cca7bd8613c5b",
+      "source_sha256": "49be3ee6ecd6122a75cd9db494a5b8f0eda3c2b472ddef184ac09d99834ad6b2",
       "category": "根目录",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "7c016bdb20bc413317c1460a840ec87254a55444df4843de4e45bc23c6c6a9b0",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "8f11c6c0cb8d338eda64395f2109ea1a12dc1df0c88a3bc900119f51816d06ba"
     },
     {
       "path": "GLOSSARY.md",
@@ -607,8 +536,8 @@
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "1573137558f4755fe25d96d3f590285e13cd2c9b64aec3fcb9445c3ca94f9e2e",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "8f0ff70fdb0aa87e4932a0bf811ab0b0730f33da987a5b9904ca27869d45ea71"
     },
     {
       "path": "SCOPE.md",
@@ -685,14 +614,14 @@
     {
       "path": "docs/engineering/domain-modeling.md",
       "mode": "100644",
-      "source_blob": "36168486f1d89ff7210a00299274091518e1ecb3",
-      "source_sha256": "c5bc4c5cc72814ab242e4a7bc411d44938ec758eba2fcb66a1fb4ebd7f048b37",
+      "source_blob": "35fba8e211ae704c4110c3ec26d81cd8d9fcf3f1",
+      "source_sha256": "98016509b1ddb6b1898a38b69b9119852e97ec3ad1ff5d3ebc20daff62fa6b2e",
       "category": "docs",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "8c2f92277825854c68775459fcbc473f421949cd579b8c65ae3fcd1d08e44cd5",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "f6a5e7ea0e52365938ce45bb48c1710e502df5baddeb5f2c4d368f9f4a2a5b95"
     },
     {
       "path": "docs/engineering/grill-with-docs.md",
@@ -973,26 +902,26 @@
     {
       "path": "package-lock.json",
       "mode": "100644",
-      "source_blob": "db12f086c92da55b5d724f0dd3afecfebd2d793f",
-      "source_sha256": "b89967d44b654ceb7b9fcc7e0d6c3f74fb110bb96eb66c65bac14099c729338d",
+      "source_blob": "2787482775ab39d301710ce8b78ce1bb3730a98b",
+      "source_sha256": "c75a88398f8a65ca08a3b2e02700f40798d21df5fce8c3fe9dcba261a6b0d2ba",
       "category": "根目录",
       "method": "原样保留",
       "preserve_reason": "保留可执行代码、配置、许可证或符号链接契约",
       "status": "已验证",
-      "validated_target_sha256": "b89967d44b654ceb7b9fcc7e0d6c3f74fb110bb96eb66c65bac14099c729338d",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "c75a88398f8a65ca08a3b2e02700f40798d21df5fce8c3fe9dcba261a6b0d2ba"
     },
     {
       "path": "package.json",
       "mode": "100644",
-      "source_blob": "fc954629d8d974406d96c33888f3ec1c977f0302",
-      "source_sha256": "95475078ea00a7d064fed8e296ca6c18022240a0d826d8e63ae8401f2b148d6f",
+      "source_blob": "56dcdcd0923218e01a0331f3bc9b630b21683cb0",
+      "source_sha256": "b11c6e189ce38687ebd6d0f7719d6e1d8c3350e2d8f0c935c32039ea5356d18b",
       "category": "根目录",
       "method": "部分字段翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "e5cc64e6551cb1136ef7ae523b6a6975573a28a0199ffe5c33114be4ec8f202a",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "c5a641b15b9bae36dd631d990ccb9759d508998b24a050f9a118d350eea0279b"
     },
     {
       "path": "scripts/link-skills.sh",
@@ -1029,6 +958,18 @@
       "status": "已验证",
       "validated_target_sha256": "1ef892ec79e2f41ffe4c4d051f0e29d70401219499b6a11e717e5db337d78984",
       "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+    },
+    {
+      "path": "scripts/check-frontmatter.mjs",
+      "mode": "100644",
+      "source_blob": "f06a876757031fd65c0aea4b200183171a09535b",
+      "source_sha256": "927bbb09063374f8a1ceca96c62543ce911ebc9fb407c03e1ac95ae75d60d0db",
+      "category": "scripts",
+      "method": "原样保留",
+      "preserve_reason": "保留可执行代码、配置、许可证或符号链接契约",
+      "status": "已验证",
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "927bbb09063374f8a1ceca96c62543ce911ebc9fb407c03e1ac95ae75d60d0db"
     },
     {
       "path": "skills/deprecated/README.md",
@@ -1093,14 +1034,14 @@
     {
       "path": "skills/engineering/code-review/SKILL.md",
       "mode": "100644",
-      "source_blob": "373a4f26e6cfa3617778397945bb069d9cb184bc",
-      "source_sha256": "09eb147f793e4647949edd32dbad278f0554dfb56e0d46b699cd4c2c55bf0357",
+      "source_blob": "83183e0ad36fd0eef25d37c7e483284b7e34c1f0",
+      "source_sha256": "9c921a8d88138a41401d8897ca1bb852088ab1b7b605cdd04edc13e3e8aab6dd",
       "category": "engineering",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "80c4ba817e8d4fc6bf8082ff84bf437a298361dfbb49902e49c74a9a2297d729",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "5578f3317294b667283029eff786f7497e65b346af15ade282a91b28283575bf"
     },
     {
       "path": "skills/engineering/code-review/agents/openai.yaml",
@@ -1129,14 +1070,14 @@
     {
       "path": "skills/engineering/codebase-design/DESIGN-IT-TWICE.md",
       "mode": "100644",
-      "source_blob": "d0990138c35c800bd821289a73115e52680c1620",
-      "source_sha256": "52b52e75655a27aea59c6966b410bac82448968ad46ef1ebb9f07c274e3ae010",
+      "source_blob": "aebdc9f8c05b40d7832de38e2fd8380e1e5507ac",
+      "source_sha256": "c222ab5a82e0405672eb9062d62496139a08828e45d07fc5f18e4952c10fac1a",
       "category": "engineering",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "a6f24a100515a75d857dd7fac35bda6782d6b3fef4e567137a8caccedf18b0c4",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "769446ebdb5c704638b68ff2332a2f2d963e0c3f94f9ffaf07432aa9a0308c80"
     },
     {
       "path": "skills/engineering/codebase-design/SKILL.md",
@@ -1213,14 +1154,14 @@
     {
       "path": "skills/engineering/domain-modeling/GLOSSARY-FORMAT.md",
       "mode": "100644",
-      "source_blob": "9c0b4c7a2e8507c23cbb5e0baa66d81699321cc6",
-      "source_sha256": "21dcc40cdec8e151a829b98ab1517c1867bc444e3665134a98c6983411996801",
+      "source_blob": "09f5f79d9f625304e51ee93a1940167a582360c1",
+      "source_sha256": "479bb4d9cae0ef5cca8fa23ffb5ed5b1b93b41490878315551ceb0c727146cb6",
       "category": "engineering",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "c95ebd3eaaa1c6c41862c9ba32d07bbd6070aa5d78cf5cb8834ac3777a632c87",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "62f5fc6eee721effb151feef0c2d93d2a37635ee13772e371c6ba0f16f730191"
     },
     {
       "path": "skills/engineering/domain-modeling/SKILL.md",
@@ -1273,14 +1214,14 @@
     {
       "path": "skills/engineering/implement-spec/SKILL.md",
       "mode": "100644",
-      "source_blob": "183923797ab58f1b3ef09e03bc1f1f203c309f37",
-      "source_sha256": "7a22dd2e60b8fcece478ced9d2533582adf3520d695acd3ab715341535c9e56d",
+      "source_blob": "73d36c23958bd04423ba3ded1c90ff0d0b858b72",
+      "source_sha256": "1993a473cec40ac85d081c112cdffdc63ec3267c2e412055ad09e013a2f623d1",
       "category": "engineering",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "4ce703a75d7d777ff98b7b37bf6b28ae1c340452f3fd99166206e9f59f787b52",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "3e4b731134aad017354c75cfd8cb22f83c7a39f6c778ed576c52ac70b0942a61"
     },
     {
       "path": "skills/engineering/implement-spec/agents/openai.yaml",
@@ -1333,14 +1274,14 @@
     {
       "path": "skills/engineering/improve-codebase-architecture/SKILL.md",
       "mode": "100644",
-      "source_blob": "44cc7d3136c44534d68ac523fa6cd37e759d2846",
-      "source_sha256": "552240a5ab5cec6b67c15dd1ad6e9f6962b1bca6ce870059a8c2713760c20392",
+      "source_blob": "f1eabb568464f03ae79a3346fc1918fdde6d8285",
+      "source_sha256": "35b03a3db61e0f5aa333ea59b54963e45a3d2ace6649b2ef4f9576603e2582a6",
       "category": "engineering",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "5c4bc59d1af744223990b1743ba03bcbefa5113ff0f2a5100b31048ae83a20d8",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "fe735122220866580430affb047a619e47721f28f38921abf62e03922b25a793"
     },
     {
       "path": "skills/engineering/improve-codebase-architecture/agents/openai.yaml",
@@ -1441,14 +1382,14 @@
     {
       "path": "skills/engineering/research/SKILL.md",
       "mode": "100644",
-      "source_blob": "fecee97e9457ba039678d2fcf1b1bc9fca78307d",
-      "source_sha256": "985569f15739c713d6784887c3d186d4ef9ac85bec5ad9c068d25bf0739928e4",
+      "source_blob": "ffc9eb89849cc4cf74962ce93d786ffd17c6a5dc",
+      "source_sha256": "1f629e18ab899412683bc6a1c4efb4339999e27c2fdac328f26ee10a8c031d33",
       "category": "engineering",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "5ba10f2027e12b24abd27bca3404666b3baad2587e984630a29b4aae531a4c26",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "052bb0c677215534de26f3060d323a5204bb4686d04ecabc7024028a7d82bbc0"
     },
     {
       "path": "skills/engineering/research/agents/openai.yaml",
@@ -1489,14 +1430,14 @@
     {
       "path": "skills/engineering/setup-matt-pocock-skills/SKILL.md",
       "mode": "100644",
-      "source_blob": "293c25b75590119794af03b037ba4288054a32b3",
-      "source_sha256": "f148858ffb7f63c03c06fca06e6fdb1d91a35c6b293244b8fdfacd5f4cc028c4",
+      "source_blob": "2df0b07981718fa5d9a51526dfbcaee87e3a543d",
+      "source_sha256": "b01e05bfe8c323171275c6ceec78b12f1bd4c62dfd26c2cfe8be806d3883f1ed",
       "category": "engineering",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "961aeaa1420bf288969a4b56fc8110803035363a6a94d96b697d98fc06bc6964",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "3a930652b8f78a3273f8f90737da709d33a556e02a256da16fea227eaf46a3e1"
     },
     {
       "path": "skills/engineering/setup-matt-pocock-skills/agents/openai.yaml",
@@ -1525,26 +1466,26 @@
     {
       "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-github.md",
       "mode": "100644",
-      "source_blob": "a63510f74038300d8da354553f9d31d1bd954d94",
-      "source_sha256": "f0653fe106dd8ee7b33be27bd7fe3104b40555896cb45f61997aed20467020c3",
+      "source_blob": "dc806f5655ae34c1701170f98208e5fb5dba7045",
+      "source_sha256": "6fdb3e9b00b7b0b115ecac3b1c00e3790f637f190abf598815368722c0a94692",
       "category": "engineering",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "1519f14a775d736e455004075848e7d1619a25f37f6b412c5ba659e2ac163562",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "22403c3a697582392128eea11da28741a44758ce850c75842aa70b00a4ce9c1d"
     },
     {
       "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-gitlab.md",
       "mode": "100644",
-      "source_blob": "81499dca459e8097d560b641f8ba7c2e1c7c9da4",
-      "source_sha256": "591a9e7057382aaccdfbed3f7ea3f2ad07e0cd29f012d18b82ee4e485fd81e24",
+      "source_blob": "1aeb5d04fadd9b7240e3f70dff20a758a1c729ea",
+      "source_sha256": "947602d33a80f98f939fb990995b8f95a3459b114b919c4221d08bd75d7cffe0",
       "category": "engineering",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "2ded3e613abca4d58eed573a455c049d42054c3a290f1c0f6e18df089508edd6",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "a3c1a7a9fabc3c5939c1b232a85b148729469f4bb955cb188055a2fd78556e05"
     },
     {
       "path": "skills/engineering/setup-matt-pocock-skills/issue-tracker-local.md",
@@ -1645,14 +1586,14 @@
     {
       "path": "skills/engineering/to-tickets/SKILL.md",
       "mode": "100644",
-      "source_blob": "9b77a01db9460c99c22d03c910c349f890f12c0e",
-      "source_sha256": "56ec23c5b2782785d4e65bff9e315b6d3aeb4ef977c174a219e99489fada1995",
+      "source_blob": "147b9df336c95e960ea8c3b579c778114e57ce42",
+      "source_sha256": "c252f6c817b7063d3810800bd3f4778c4f1ade761a59ebcae9efc93c0285ff17",
       "category": "engineering",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "d619d7226f23b8321cb5d9e899ed02336da77d8b21d23a3d10f48c34ccfe63c9",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "72d9d6ce1b4aa272d1da25b70440a1a6a254ed43dc3da869db33dd630ffaa7ae"
     },
     {
       "path": "skills/engineering/to-tickets/agents/openai.yaml",
@@ -1717,14 +1658,14 @@
     {
       "path": "skills/engineering/wayfinder/SKILL.md",
       "mode": "100644",
-      "source_blob": "e28cf3018906d6d60fc5b25390b4eeea035dd290",
-      "source_sha256": "9be7b478c389605a24517d27752f278933588da97a1b5921b165f455edf4c5b7",
+      "source_blob": "975d6bf9c0a49d18a651f3335e0b4dcf8650fe31",
+      "source_sha256": "0c9fa96791aebf3b7d654cf35c6aadde97d81f57c17b07d13b27c14d9c46561f",
       "category": "engineering",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "af5bc1546e6d5617f3c113eab2ab0ec2027ede7102a90656312555077ee61e83",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "01d39c4735cf0c1457d3eddbc913ad1a4a7b92c083fab91d6ce2038aa0bc7a8b"
     },
     {
       "path": "skills/engineering/wayfinder/agents/openai.yaml",
@@ -1777,38 +1718,38 @@
     {
       "path": "skills/in-progress/README.md",
       "mode": "100644",
-      "source_blob": "792ebaa0aecbc24bf02742558df8873c9df72af2",
-      "source_sha256": "740e1d097748d68ebc00cb98de7b2dadbbac0e714af37a0d6a251819c0073584",
+      "source_blob": "456c29d0257d339a857cfeb75f70bed8a8254ee7",
+      "source_sha256": "9f413fdefba0eb7c1a8427fbdaeaaf7898ee95d15470290d0b5df75de56e18d7",
       "category": "in-progress",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "cca19bff4c49c5cd70a27b2ad32e6795d84e66a54d5eacabd7e377b14e6bd2f3",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "8a449460594c6fb5fd131b38f7bbdc724dce42afaeec51ef0832ca1d520a6aa7"
     },
     {
       "path": "skills/in-progress/chief-of-staff/SKILL.md",
       "mode": "100644",
-      "source_blob": "97da622d09acaaacebbb4482663c907e241f4594",
-      "source_sha256": "6cc6e47ab5022f3e45e5be0fedbb0f6e645f4f0190d6b0c51c7cd60c2d7c1d98",
+      "source_blob": "d823bf86956c570f74545e93b77b25338b437671",
+      "source_sha256": "1f508d8ebbdbad8704bb24c5016094897a4ebbfe5804e370434b5e5fbeb59c4a",
       "category": "in-progress",
       "method": "全文翻译",
       "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
       "status": "已验证",
-      "validated_target_sha256": "d338c9a6d6b5a17e5dfe4afb0980202257b142dca4f0ed4700b6520197eba341",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "668655d84cf026120cebb09fa3f375fcfccda8adebcc3dd51844d1914ab2752c"
     },
     {
       "path": "skills/in-progress/chief-of-staff/agents/openai.yaml",
       "mode": "100644",
-      "source_blob": "080598b44ad9c843dc3457b6e0e32368aaeec84d",
-      "source_sha256": "c0f68ed9da6977adc97a791be3bb0830d301b2d27f9c635d92d6f325bffefb83",
+      "source_blob": "d9358ad457d46f6ee33d9bbc6897216a24b25d25",
+      "source_sha256": "711e33a57dfcf5fe5ea611f360e0b59a6b3aad4ef8bc5c229d566490d7303ab5",
       "category": "in-progress",
       "method": "部分字段翻译",
       "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
       "status": "已验证",
-      "validated_target_sha256": "ee5a04eb60966f079b9f7fa821ef66900a1e6f99b179fe5cef320b7a67467b77",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "71e1cbe74118b88e2779d4b3f8efc4ad33d41a6bccefb6a153405a8546578f2b"
     },
     {
       "path": "skills/in-progress/claude-handoff/SKILL.md",
@@ -1965,6 +1906,78 @@
       "status": "已验证",
       "validated_target_sha256": "611b5e792b6a0ad588d143daecccb1b7e9ee7e38f94634977d11a49e5597e579",
       "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+    },
+    {
+      "path": "skills/in-progress/software-factory/EXAMPLE-TASKS.md",
+      "mode": "100644",
+      "source_blob": "acb0f2b72d7075be4910b27733b788229c756d55",
+      "source_sha256": "31c73748cd47b040fb11737f47634bba63b32cc6680000a9b22b6bc898155e49",
+      "category": "in-progress",
+      "method": "全文翻译",
+      "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
+      "status": "已验证",
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "4cad9ac7b93d2a4931c154be8f5b6572b15bb325829768d762f8a4f31814f503"
+    },
+    {
+      "path": "skills/in-progress/software-factory/GIT-HOSTS.md",
+      "mode": "100644",
+      "source_blob": "2c886f0d6c0a8ed17100d1ee7f94da4a07599a18",
+      "source_sha256": "f6b453cd0b1601c329dcfbffcb4added077683a4b777c819530ff0a940b1147f",
+      "category": "in-progress",
+      "method": "全文翻译",
+      "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
+      "status": "已验证",
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "1844c932d53df2497e8631035ec353c4b11e50b60949cbff4bf4bdda6af67d29"
+    },
+    {
+      "path": "skills/in-progress/software-factory/OBSERVABILITY-PLATFORMS.md",
+      "mode": "100644",
+      "source_blob": "6eceea324a0ec64c1313020107517e3fb8af8d96",
+      "source_sha256": "c3bd68e1bd105ccdda407a7aa909807131a20117bbf510d1ad0cfefffa25cb4c",
+      "category": "in-progress",
+      "method": "全文翻译",
+      "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
+      "status": "已验证",
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "ea12244b215a5af27e1e6e6cef4de0b96c99747cfa3dee93d41bd2e9d19521f7"
+    },
+    {
+      "path": "skills/in-progress/software-factory/RUNNERS.md",
+      "mode": "100644",
+      "source_blob": "18c0be3d2397d1e9cefaf92870fbe3cf905b4a68",
+      "source_sha256": "85aacfb9acac67948c1659562d60b52c2a13936faddd24de26c9094b35ff70e7",
+      "category": "in-progress",
+      "method": "全文翻译",
+      "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
+      "status": "已验证",
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "79b778842563d06f93ba265774cadca10d18060245ee90fecf0ea9d02e383fb5"
+    },
+    {
+      "path": "skills/in-progress/software-factory/SKILL.md",
+      "mode": "100644",
+      "source_blob": "ba4adc45935e8c24d6bed9b869792e4436ad5979",
+      "source_sha256": "567326e926d5bab0548aad11effaa6aef3d4dfa1ed385af22413628f49a48285",
+      "category": "in-progress",
+      "method": "全文翻译",
+      "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
+      "status": "已验证",
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "a90609ea65c3287795a3f225ca124c3b0f4cbb7c46209dea61219c6172201076"
+    },
+    {
+      "path": "skills/in-progress/software-factory/TICKET-TRACKERS.md",
+      "mode": "100644",
+      "source_blob": "ffae0bd22e419b89cbd2d822a7d35d1a90e14e22",
+      "source_sha256": "4b68a198d6c1a6d47f9ad7eb1f02cc3e60778a2b1610f8b2ac23f72230d575b2",
+      "category": "in-progress",
+      "method": "全文翻译",
+      "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
+      "status": "已验证",
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "2de78c7ab8f5401254402f7b1fe2103b00075b98a4e5d3ec38bd108bee29dcc1"
     },
     {
       "path": "skills/misc/README.md",
@@ -2125,14 +2138,14 @@
     {
       "path": "skills/productivity/grilling/SKILL.md",
       "mode": "100644",
-      "source_blob": "df69d9936880cd3314c28858c6c52f48db23b856",
-      "source_sha256": "befdff1e27a1dfe2a294d5871169ac1afe16d983911daa4f32627514a48c1e15",
+      "source_blob": "d2f09a18e6a6c65c55f1271ba08dfeaf06f0bed3",
+      "source_sha256": "a146842ed93ca43d833550fa9adf02e58cb63c83fea9d4b4522995b82242d4e2",
       "category": "productivity",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validated_target_sha256": "69e094f365d1e22a12bcb56014afae3e1b541483c5b4960fcb862ccc0c9ec01f",
-      "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
+      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "a5d63c7a1915dd98fa69a2350a4afa41ef333c03adb784eb4b8ffbda9cf8f771"
     },
     {
       "path": "skills/productivity/grilling/agents/openai.yaml",
@@ -2327,7 +2340,7 @@
       "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
     }
   ],
-  "readme_notice": "本仓库是 Matt Pocock 的 mattpocock/skills 项目的非官方简体中文翻译，基于冻结提交 49dd158d1076134a641b33efb035946536778336。下文第一人称及安装来源均保留上游身份，安装命令指向英文上游。详见[中文版本说明](wiki/translation.html)。\n\n",
+  "readme_notice": "本仓库是 Matt Pocock 的 mattpocock/skills 项目的非官方简体中文翻译，基于冻结提交 bbadaa631c37af594e5a05c9cefacd9956136b18。下文第一人称及安装来源均保留上游身份，安装命令指向英文上游。详见[中文版本说明](wiki/translation.html)。\n\n",
   "html_attribute_translations": {
     "README.md": [
       {
@@ -2348,15 +2361,15 @@
     ]
   },
   "completion": {
-    "date": "2026-10-11",
+    "date": "2026-11-28",
     "status": "完成",
-    "scope": "上游当前 1.3.1 快照及 16 个待发布 changeset 已同步中文，完成全量本地验收。Claude CLI 与 shellcheck 未安装；用户已授权随后提交、合并至 main 并推送 origin。未安装或实际调用技能，Git 交付状态以提交历史与 origin/main 为准。",
-    "source_paths": 190,
-    "translated_paths": 175,
-    "skills": 38,
-    "preserved_paths": 15
+    "scope": "上游 bbadaa6（版本 1.3.2）快照及 8 个待发布 changeset 已同步中文，完成全量本地验收。uv 离线缓存缺 pyyaml，按规范去掉 --offline 运行；claude plugin validate . --strict 已执行，退出非 0，两项警告均为上游既有结构问题（根 CLAUDE.md 不作为插件上下文加载、ICON_MISSING），非本次引入；shellcheck 未安装。已运行 scripts/link-skills.sh 重新链接本地 harness 技能目录。未安装插件或实际调用技能，Git 交付状态以提交历史与 origin/main 为准。",
+    "source_paths": 191,
+    "translated_paths": 174,
+    "skills": 39,
+    "preserved_paths": 17
   },
-  "previous_source_commit": "c55ee46073ed923f86ce59a5eb3b6d895095d1b7",
+  "previous_source_commit": "49dd158d1076134a641b33efb035946536778336",
   "mutable_yaml_paths": {
     ".github/ISSUE_TEMPLATE/bug.yml": [
       "$.name",
@@ -2366,12 +2379,18 @@
       "$.body[1].attributes.description",
       "$.body[2].attributes.label",
       "$.body[2].attributes.description",
+      "$.body[2].attributes.placeholder",
       "$.body[3].attributes.label",
       "$.body[3].attributes.description",
       "$.body[4].attributes.label",
       "$.body[4].attributes.description",
       "$.body[5].attributes.label",
-      "$.body[5].attributes.description"
+      "$.body[5].attributes.description",
+      "$.body[6].attributes.label",
+      "$.body[6].attributes.description",
+      "$.body[7].attributes.label",
+      "$.body[7].attributes.options[0].label",
+      "$.body[7].attributes.options[1].label"
     ],
     ".github/ISSUE_TEMPLATE/idea.yml": [
       "$.name",
@@ -2379,6 +2398,8 @@
       "$.body[0].attributes.value",
       "$.body[1].attributes.label",
       "$.body[1].attributes.options[0].label",
+      "$.body[1].attributes.options[1].label",
+      "$.body[1].attributes.options[2].label",
       "$.body[2].attributes.label",
       "$.body[2].attributes.description",
       "$.body[3].attributes.label",
@@ -2388,27 +2409,26 @@
     ],
     ".github/ISSUE_TEMPLATE/config.yml": [
       "$.contact_links[0].name",
-      "$.contact_links[0].about"
+      "$.contact_links[0].about",
+      "$.contact_links[1].name",
+      "$.contact_links[1].about",
+      "$.contact_links[2].name",
+      "$.contact_links[2].about",
+      "$.contact_links[3].name",
+      "$.contact_links[3].about"
     ]
   },
-  "localized_additions": {
-    "skills/in-progress/README.md": [
-      {
-        "text": "- **[chief-of-staff](./chief-of-staff/SKILL.md)**：在长时间运行的单个会话中，协调子 agent 和定期计划推进长期目标，并持续改善 agent 工作环境。由用户调用。\n",
-        "reason": "上游新增了 chief-of-staff，但未将其加入分类索引；按本仓库 AGENTS.md 补齐 beta 分类清单，不纳入正式插件。"
-      }
-    ]
-  },
+  "localized_additions": {},
   "archived_docs": [
     "docs/engineering/resolving-merge-conflicts.md"
   ],
   "snapshot_counts": {
-    "paths": 190,
-    "skills": 38,
+    "paths": 191,
+    "skills": 39,
     "agents": 38,
     "buckets": {
       "engineering": 20,
-      "in-progress": 7,
+      "in-progress": 8,
       "misc": 4,
       "productivity": 7
     },
