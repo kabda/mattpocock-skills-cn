@@ -1,9 +1,9 @@
 {
   "mode": "全量",
-  "source_commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
-  "paths": 191,
+  "source_commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
+  "paths": 192,
   "skills": 39,
-  "reviewed_paths": 174,
+  "reviewed_paths": 175,
   "reviewed_skills": 39,
   "preserved_paths": 17,
   "errors": [],

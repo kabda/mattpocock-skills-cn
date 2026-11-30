@@ -2,8 +2,8 @@
   "source_repository": "mattpocock/skills",
   "target_repository": "kabda/mattpocock-skills-cn",
   "source_path": "/Users/zxj/Developer/open-source/skills",
-  "source_commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
-  "source_tree": "35c89b525b28cea0e9781247565dbeacdcda54cd",
+  "source_commit": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
+  "source_tree": "40706553102686aa8af6cd11e5870f78241b1624",
   "source_initial_status": "",
   "existing_files": {
     "wiki/translation-goal.html": "a31327e6640477d955d50041e4d84712b4c4301b2a210945003419a734454f99",
@@ -214,6 +214,18 @@
       "status": "已验证",
       "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
       "validated_target_sha256": "d566de3cb9bb54f6722487a738369933467c75545a87af5d111bfb6a36d2e116"
+    },
+    {
+      "path": ".changeset/to-tickets-optional-parent.md",
+      "mode": "100644",
+      "source_blob": "392b532b998069e45beab9dfa5274c08c3116db8",
+      "source_sha256": "ceed3561d5e1fa730a41e69003c81f8748e98ca6bae42f04a9506ae81b6f048b",
+      "category": ".changeset",
+      "method": "全文翻译",
+      "preserve_reason": "保留命令、路径、URL、技术标识及不可变元数据；自然语言译为中文",
+      "status": "已验证",
+      "validation": "2026-11-30 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "0302b3db0cbe4c90e0b06bd5723224a7962b85b9ef0d1507c810d9bd798e5044"
     },
     {
       "path": ".changeset/to-tickets-parent-title.md",
@@ -536,8 +548,8 @@
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
-      "validated_target_sha256": "8f0ff70fdb0aa87e4932a0bf811ab0b0730f33da987a5b9904ca27869d45ea71"
+      "validation": "2026-11-30 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "3b074119bb3f7f29021107a43fbdbed3b65403756b31cf9e3a43c173b4e5f66d"
     },
     {
       "path": "SCOPE.md",
@@ -1586,14 +1598,14 @@
     {
       "path": "skills/engineering/to-tickets/SKILL.md",
       "mode": "100644",
-      "source_blob": "147b9df336c95e960ea8c3b579c778114e57ce42",
-      "source_sha256": "c252f6c817b7063d3810800bd3f4778c4f1ade761a59ebcae9efc93c0285ff17",
+      "source_blob": "a31c1a46a74faf3c423578f8d5edd529f6be36d6",
+      "source_sha256": "d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1",
       "category": "engineering",
       "method": "全文翻译",
       "preserve_reason": "保留技术标识、命令、URL、固定输出和元数据结构",
       "status": "已验证",
-      "validation": "2026-11-28 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
-      "validated_target_sha256": "72d9d6ce1b4aa272d1da25b70440a1a6a254ed43dc3da869db33dd630ffaa7ae"
+      "validation": "2026-11-30 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md",
+      "validated_target_sha256": "f559b5b507280d5a3c4dcd1143b60200ee17614a8b509bf5ecdc27fabe62f96b"
     },
     {
       "path": "skills/engineering/to-tickets/agents/openai.yaml",
@@ -2340,7 +2352,7 @@
       "validation": "2026-10-11 全量 validate.py / audit.py、版本及 shell 语法检查；平台运行边界见 validation.md"
     }
   ],
-  "readme_notice": "本仓库是 Matt Pocock 的 mattpocock/skills 项目的非官方简体中文翻译，基于冻结提交 bbadaa631c37af594e5a05c9cefacd9956136b18。下文第一人称及安装来源均保留上游身份，安装命令指向英文上游。详见[中文版本说明](wiki/translation.html)。\n\n",
+  "readme_notice": "本仓库是 Matt Pocock 的 mattpocock/skills 项目的非官方简体中文翻译，基于冻结提交 255351f0a1d3a3a1b6fcf87200c1110f5e8c5777。下文第一人称及安装来源均保留上游身份，安装命令指向英文上游。详见[中文版本说明](wiki/translation.html)。\n\n",
   "html_attribute_translations": {
     "README.md": [
       {
@@ -2361,15 +2373,15 @@
     ]
   },
   "completion": {
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "status": "完成",
-    "scope": "上游 bbadaa6（版本 1.3.2）快照及 8 个待发布 changeset 已同步中文，完成全量本地验收。uv 离线缓存缺 pyyaml，按规范去掉 --offline 运行；claude plugin validate . --strict 已执行，退出非 0，两项警告均为上游既有结构问题（根 CLAUDE.md 不作为插件上下文加载、ICON_MISSING），非本次引入；shellcheck 未安装。已运行 scripts/link-skills.sh 重新链接本地 harness 技能目录。未安装插件或实际调用技能，Git 交付状态以提交历史与 origin/main 为准。",
-    "source_paths": 191,
-    "translated_paths": 174,
+    "scope": "上游 255351f（版本 1.3.2）快照及 9 个待发布 changeset 已同步中文，完成全量本地验收。本次差分仅 to-tickets SKILL.md 的 Parent 节标题改为可选与新增对应 changeset；uv 离线缓存本次可用，未降级；未修改 plugin manifest，claude plugin validate . --strict 不适用未运行；shellcheck 未安装。无技能新增、移除或重命名，未运行 scripts/link-skills.sh。未安装插件或实际调用技能，Git 交付状态以提交历史与 origin/main 为准。",
+    "source_paths": 192,
+    "translated_paths": 175,
     "skills": 39,
     "preserved_paths": 17
   },
-  "previous_source_commit": "49dd158d1076134a641b33efb035946536778336",
+  "previous_source_commit": "bbadaa631c37af594e5a05c9cefacd9956136b18",
   "mutable_yaml_paths": {
     ".github/ISSUE_TEMPLATE/bug.yml": [
       "$.name",
@@ -2423,7 +2435,7 @@
     "docs/engineering/resolving-merge-conflicts.md"
   ],
   "snapshot_counts": {
-    "paths": 191,
+    "paths": 192,
     "skills": 39,
     "agents": 38,
     "buckets": {

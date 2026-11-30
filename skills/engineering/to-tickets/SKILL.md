@@ -97,7 +97,7 @@ disable-model-invocation: true
 
 <issue-template>
 
-## Parent
+## Parent (optional)
 
 父 issue 的标题，后跟其在跟踪器上的引用。
 

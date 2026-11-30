@@ -765,9 +765,9 @@
     "final_validation": "2026-10-11：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/to-tickets/SKILL.md": {
-    "source_sha256": "c252f6c817b7063d3810800bd3f4778c4f1ade761a59ebcae9efc93c0285ff17",
-    "target_sha256": "72d9d6ce1b4aa272d1da25b70440a1a6a254ed43dc3da869db33dd630ffaa7ae",
-    "review": "2026-11-28：对照 49dd158 至 bbadaa6 的逐行差分翻译；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
+    "source_sha256": "d952e2e773ace0bf72e06356d37e375f06e7e89c6071668699b3f6dffb3543c1",
+    "target_sha256": "f559b5b507280d5a3c4dcd1143b60200ee17614a8b509bf5ecdc27fabe62f96b",
+    "review": "2026-11-30：对照 bbadaa6 至 255351f 的逐行差分翻译；issue 模板 Parent 节标题改为 Parent (optional)，固定输出标题保留英文；未变化部分沿用已校对译文；核对规范强度、固定输出、命令及元数据。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -776,7 +776,7 @@
       "链接及代码块用途"
     ],
     "fences": [],
-    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-30：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "skills/engineering/to-tickets/agents/openai.yaml": {
     "source_sha256": "21bc6215fffcd7614e9f772bb1760e87cc5fc7dcc707e7d282bc9414267a6090",
@@ -2307,8 +2307,8 @@
   },
   "README.md": {
     "source_sha256": "345041d56cf1411b6b3ca1cc54014d26c563890f817f4cb9e2cb193dcd771a3e",
-    "target_sha256": "8f0ff70fdb0aa87e4932a0bf811ab0b0730f33da987a5b9904ca27869d45ea71",
-    "review": "2026-11-28：仅更新顶部中文声明的冻结提交 SHA 至 bbadaa631c37af594e5a05c9cefacd9956136b18；其余内容沿用已校对译文。自动结构验收另记。",
+    "target_sha256": "3b074119bb3f7f29021107a43fbdbed3b65403756b31cf9e3a43c173b4e5f66d",
+    "review": "2026-11-30：仅更新顶部中文声明的冻结提交 SHA 至 255351f0a1d3a3a1b6fcf87200c1110f5e8c5777；其余内容沿用已校对译文。自动结构验收另记。",
     "checks": [
       "全文及增量逐段对照",
       "前提及规范强度",
@@ -2345,7 +2345,7 @@
     "post_review_changes": [
       "仅添加 14 个原标题兼容锚点，见 anchors.json"
     ],
-    "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+    "final_validation": "2026-11-30：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   },
   "CLAUDE.md": {
     "source_sha256": "49be3ee6ecd6122a75cd9db494a5b8f0eda3c2b472ddef184ac09d99834ad6b2",
@@ -3155,5 +3155,19 @@
     ],
     "fences": [],
     "final_validation": "2026-11-28：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
+  },
+  ".changeset/to-tickets-optional-parent.md": {
+    "source_sha256": "ceed3561d5e1fa730a41e69003c81f8748e98ca6bae42f04a9506ae81b6f048b",
+    "target_sha256": "0302b3db0cbe4c90e0b06bd5723224a7962b85b9ef0d1507c810d9bd798e5044",
+    "review": "2026-11-30：新增文件全文逐段校对；核对术语、触发词、固定字面量、链接及元数据。自动结构验收另记。",
+    "checks": [
+      "全文及增量逐段对照",
+      "前提及规范强度",
+      "术语与触发词",
+      "接口与固定字面量",
+      "链接及代码块用途"
+    ],
+    "fences": [],
+    "final_validation": "2026-11-30：源译 hash、元数据、结构、链接、英文保留分类与技术字面量通过全量本地验收；译义记录按增量校对或继承注明。"
   }
 }
